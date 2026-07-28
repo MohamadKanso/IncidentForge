@@ -12,6 +12,19 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
+  <style data-redesign="editorial-square">
+    :root { --ink: #111414; --paper: #e8e7df; --panel: #191d1d; --panel-2: #202525; --line: #4d5450; --muted: #909891; --acid: #b9a35e; --fault: #b7604f; --cyan: #759ba0; }
+    *, *::before, *::after { border-radius: 0 !important; box-shadow: none !important; background-image: none !important; }
+    body { background: var(--ink); }
+    body::before, .noise { display: none; }
+    .site-header { background: var(--ink); backdrop-filter: none; }
+    .live-state i, .signal-pulse i { background: var(--acid); box-shadow: none; animation: none; }
+    .hero-machine, .incident-shell, .evidence-panel, .rca-panel, .truth-panel, .principles, .engine-grid, .score-deck { background: var(--panel); border-color: var(--line); }
+    .primary-action, .score-button { background: var(--acid); color: var(--ink); border-color: var(--acid); }
+    .hero-copy h1, .section-heading h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.035em; }
+    .machine-core, .signal { border-color: var(--line); background: var(--panel-2); }
+    .severity { color: var(--fault); border-color: var(--fault); }
+  </style>
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
