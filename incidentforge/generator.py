@@ -17,7 +17,8 @@ def generate_bundle(scenario: ScenarioDefinition | str, seed: int = 7) -> Incide
 
     definition = get_scenario(scenario) if isinstance(scenario, str) else scenario
     rng = random.Random(seed)
-    started = datetime(2026, 1, 15, 10, 0, tzinfo=timezone.utc) + timedelta(minutes=rng.randint(0, 240))
+    first_start = datetime(2026, 1, 15, 10, 0, tzinfo=timezone.utc)
+    started = first_start + timedelta(minutes=rng.randint(0, 240))
     incident_id = _incident_id(definition.slug, seed)
 
     alert = _alert(definition, incident_id, started)
