@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import html
 import json
-from datetime import UTC, datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 from incidentforge.models import ScoreBreakdown
@@ -50,7 +50,7 @@ Overall: {score.overall:.2f}
 
 
 def render_html(score: ScoreBreakdown, ground_truth: dict[str, object]) -> str:
-    generated_at = datetime.now(UTC).strftime("%Y-%m-%d %H:%M UTC")
+    generated_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     missing_evidence = _list_items(score.missing_evidence)
     missing_remediation = _list_items(score.missing_remediation)
     red_herrings = _list_items(score.triggered_red_herrings)

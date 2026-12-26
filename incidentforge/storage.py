@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import json
 import sqlite3
-from datetime import UTC, datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 from incidentforge.models import ScoreBreakdown
@@ -37,7 +37,7 @@ def record_score(
             VALUES (?, ?, ?, ?, ?, ?)
             """,
             (
-                datetime.now(UTC).isoformat(),
+                datetime.now(timezone.utc).isoformat(),
                 str(ground_truth.get("incident_id", "unknown")),
                 str(ground_truth.get("scenario", "unknown")),
                 str(ground_truth.get("service", "unknown")),
