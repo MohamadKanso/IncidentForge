@@ -8,6 +8,7 @@ from collections.abc import Iterable
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from incidentforge.evidence import agent_evidence
 from incidentforge.models import IncidentBundle, ScenarioDefinition
 from incidentforge.scenarios import get_scenario
 
@@ -47,6 +48,7 @@ def write_bundle(bundle: IncidentBundle, output_dir: str | Path) -> Path:
     output = Path(output_dir)
     output.mkdir(parents=True, exist_ok=True)
 
+    _write_json(output / "agent_evidence.json", agent_evidence(bundle))
     _write_json(output / "manifest.json", bundle.manifest())
     _write_json(output / "alert.json", bundle.alert)
     _write_json(output / "traces.json", bundle.traces)
@@ -129,13 +131,30 @@ def _metrics(
         for index, name in enumerate(signal_names):
             baseline = 10 + index * 5
             spike = rng.randint(80, 180) * (index + 1)
+            # Keep the observations consistent with the scenario, including
+            # negative evidence such as normal CPU or spare worker capacity.
+            synthetic = round(baseline + (spike * phase) + rng.random() * 3, 2)
+            value, unit = {
+                "consumer_lag_spike": (round(180 + 53000 * phase**2), "offsets"),
+                "stable_broker_cpu": (30 + spike % 11, "percent"),
+                "deserialize_errors": (round(phase * 90), "errors/min"),
+                "pgbouncer_waiting_clients": (round(phase * 146), "clients"),
+                "db_cpu_normal": (36 + spike % 18, "percent"),
+                "retry_timeout_logs": (round(phase * 120), "retries/min"),
+                "queued_dag_runs": (round(2 + phase * 316), "runs"),
+                "catchup_config": (1, "enabled"),
+                "worker_capacity_ok": (45 + spike % 25, "percent used"),
+                "fragmentation_ratio": (round(1.2 + min(1, minute / 12) * 1.6, 2), "ratio"),
+                "evicted_keys": (round(phase * 780), "keys/min"),
+                "large_key_logs": (96 + spike % 25, "KB"),
+            }.get(name, (synthetic, "score"))
             rows.append(
                 {
                     "timestamp": timestamp,
                     "metric": name,
                     "service": definition.service,
-                    "value": round(baseline + (spike * phase) + rng.random() * 3, 2),
-                    "unit": "score",
+                    "value": value,
+                    "unit": unit,
                     "signal": "expected_evidence",
                 }
             )

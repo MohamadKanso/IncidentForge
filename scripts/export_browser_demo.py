@@ -5,9 +5,9 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from incidentforge.evidence import agent_evidence
 from incidentforge.generator import generate_bundle
 from incidentforge.scenarios import list_scenarios
-
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "docs" / "data" / "scenarios.json"
@@ -42,6 +42,10 @@ def main() -> None:
     payload = []
     for index, scenario in enumerate(list_scenarios(), start=1):
         bundle = generate_bundle(scenario, seed=7 + index)
+        OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+        (OUTPUT.parent / f"{bundle.incident_id}.json").write_text(
+            json.dumps(agent_evidence(bundle), indent=2) + "\n", encoding="utf-8"
+        )
         payload.append(
             {
                 "definition": scenario.to_dict(),

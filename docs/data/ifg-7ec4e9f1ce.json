@@ -1,0 +1,806 @@
+{
+  "schema_version": "incidentforge.evidence.v1",
+  "incident_id": "ifg-7ec4e9f1ce",
+  "started_at": "2026-01-15T11:58:00+00:00",
+  "service": "orders-api",
+  "severity": "SEV1",
+  "impact": "Order creation p95 latency reaches 9.4 seconds and error rate reaches 11 percent.",
+  "logs": [
+    {
+      "timestamp": "2026-01-15T11:58:00+00:00",
+      "level": "WARN",
+      "service": "orders-api",
+      "message": "inventory retries increase without pool releases",
+      "trace_id": "0121f3d0f4c32f74"
+    },
+    {
+      "timestamp": "2026-01-15T11:58:00+00:00",
+      "level": "INFO",
+      "service": "orders-api",
+      "message": "background refresh completed"
+    },
+    {
+      "timestamp": "2026-01-15T11:58:00+00:00",
+      "level": "INFO",
+      "service": "orders-api",
+      "message": "rate limiter budget healthy"
+    },
+    {
+      "timestamp": "2026-01-15T12:03:00+00:00",
+      "level": "INFO",
+      "service": "change-feed",
+      "message": "CloudFront cache hit ratio dropped."
+    },
+    {
+      "timestamp": "2026-01-15T12:04:00+00:00",
+      "level": "WARN",
+      "service": "pgbouncer",
+      "message": "waiting clients rise",
+      "trace_id": "26dc1df20ca4c653"
+    },
+    {
+      "timestamp": "2026-01-15T12:04:00+00:00",
+      "level": "INFO",
+      "service": "edge-router",
+      "message": "health check passed"
+    },
+    {
+      "timestamp": "2026-01-15T12:05:00+00:00",
+      "level": "INFO",
+      "service": "change-feed",
+      "message": "A read replica reported replication lag."
+    },
+    {
+      "timestamp": "2026-01-15T12:07:00+00:00",
+      "level": "WARN",
+      "service": "orders-api",
+      "message": "5xx errors breach SLO",
+      "trace_id": "d337ce0a8f1866bb"
+    },
+    {
+      "timestamp": "2026-01-15T12:11:00+00:00",
+      "level": "ERROR",
+      "service": "pagerduty",
+      "message": "SEV1 alert triggered",
+      "trace_id": "b9535d4478f79dfd"
+    },
+    {
+      "timestamp": "2026-01-15T12:11:00+00:00",
+      "level": "WARN",
+      "service": "orders-api",
+      "message": "health check passed"
+    },
+    {
+      "timestamp": "2026-01-15T12:13:00+00:00",
+      "level": "WARN",
+      "service": "edge-router",
+      "message": "request sample accepted"
+    },
+    {
+      "timestamp": "2026-01-15T12:19:00+00:00",
+      "level": "INFO",
+      "service": "orders-api",
+      "message": "background refresh completed"
+    },
+    {
+      "timestamp": "2026-01-15T12:20:00+00:00",
+      "level": "INFO",
+      "service": "worker-pool",
+      "message": "health check passed"
+    },
+    {
+      "timestamp": "2026-01-15T12:28:00+00:00",
+      "level": "INFO",
+      "service": "worker-pool",
+      "message": "background refresh completed"
+    },
+    {
+      "timestamp": "2026-01-15T12:28:00+00:00",
+      "level": "WARN",
+      "service": "edge-router",
+      "message": "request sample accepted"
+    },
+    {
+      "timestamp": "2026-01-15T12:28:00+00:00",
+      "level": "INFO",
+      "service": "orders-api",
+      "message": "request sample accepted"
+    },
+    {
+      "timestamp": "2026-01-15T12:28:00+00:00",
+      "level": "INFO",
+      "service": "edge-router",
+      "message": "request sample accepted"
+    },
+    {
+      "timestamp": "2026-01-15T12:28:00+00:00",
+      "level": "INFO",
+      "service": "worker-pool",
+      "message": "background refresh completed"
+    }
+  ],
+  "metrics": [
+    {
+      "timestamp": "2026-01-15T11:58:00+00:00",
+      "service": "orders-api",
+      "metric": "service_error_rate",
+      "value": 0.01,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:58:00+00:00",
+      "service": "orders-api",
+      "metric": "service_p95_latency_ms",
+      "value": 180,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:58:00+00:00",
+      "service": "orders-api",
+      "metric": "pgbouncer_waiting_clients",
+      "value": 0,
+      "unit": "clients"
+    },
+    {
+      "timestamp": "2026-01-15T11:58:00+00:00",
+      "service": "orders-api",
+      "metric": "retry_timeout_logs",
+      "value": 0,
+      "unit": "retries/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:58:00+00:00",
+      "service": "orders-api",
+      "metric": "db_cpu_normal",
+      "value": 36,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T12:00:00+00:00",
+      "service": "orders-api",
+      "metric": "service_error_rate",
+      "value": 0.0233,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:00:00+00:00",
+      "service": "orders-api",
+      "metric": "service_p95_latency_ms",
+      "value": 734,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:00:00+00:00",
+      "service": "orders-api",
+      "metric": "pgbouncer_waiting_clients",
+      "value": 18,
+      "unit": "clients"
+    },
+    {
+      "timestamp": "2026-01-15T12:00:00+00:00",
+      "service": "orders-api",
+      "metric": "retry_timeout_logs",
+      "value": 15,
+      "unit": "retries/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:00:00+00:00",
+      "service": "orders-api",
+      "metric": "db_cpu_normal",
+      "value": 42,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T12:02:00+00:00",
+      "service": "orders-api",
+      "metric": "service_error_rate",
+      "value": 0.0417,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:02:00+00:00",
+      "service": "orders-api",
+      "metric": "service_p95_latency_ms",
+      "value": 2089,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:02:00+00:00",
+      "service": "orders-api",
+      "metric": "pgbouncer_waiting_clients",
+      "value": 36,
+      "unit": "clients"
+    },
+    {
+      "timestamp": "2026-01-15T12:02:00+00:00",
+      "service": "orders-api",
+      "metric": "retry_timeout_logs",
+      "value": 30,
+      "unit": "retries/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:02:00+00:00",
+      "service": "orders-api",
+      "metric": "db_cpu_normal",
+      "value": 36,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T12:04:00+00:00",
+      "service": "orders-api",
+      "metric": "service_error_rate",
+      "value": 0.057,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:04:00+00:00",
+      "service": "orders-api",
+      "metric": "service_p95_latency_ms",
+      "value": 2631,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:04:00+00:00",
+      "service": "orders-api",
+      "metric": "pgbouncer_waiting_clients",
+      "value": 55,
+      "unit": "clients"
+    },
+    {
+      "timestamp": "2026-01-15T12:04:00+00:00",
+      "service": "orders-api",
+      "metric": "retry_timeout_logs",
+      "value": 45,
+      "unit": "retries/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:04:00+00:00",
+      "service": "orders-api",
+      "metric": "db_cpu_normal",
+      "value": 45,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T12:06:00+00:00",
+      "service": "orders-api",
+      "metric": "service_error_rate",
+      "value": 0.0511,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:06:00+00:00",
+      "service": "orders-api",
+      "metric": "service_p95_latency_ms",
+      "value": 1948,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:06:00+00:00",
+      "service": "orders-api",
+      "metric": "pgbouncer_waiting_clients",
+      "value": 73,
+      "unit": "clients"
+    },
+    {
+      "timestamp": "2026-01-15T12:06:00+00:00",
+      "service": "orders-api",
+      "metric": "retry_timeout_logs",
+      "value": 60,
+      "unit": "retries/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:06:00+00:00",
+      "service": "orders-api",
+      "metric": "db_cpu_normal",
+      "value": 48,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T12:08:00+00:00",
+      "service": "orders-api",
+      "metric": "service_error_rate",
+      "value": 0.0666,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:08:00+00:00",
+      "service": "orders-api",
+      "metric": "service_p95_latency_ms",
+      "value": 1463,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:08:00+00:00",
+      "service": "orders-api",
+      "metric": "pgbouncer_waiting_clients",
+      "value": 91,
+      "unit": "clients"
+    },
+    {
+      "timestamp": "2026-01-15T12:08:00+00:00",
+      "service": "orders-api",
+      "metric": "retry_timeout_logs",
+      "value": 75,
+      "unit": "retries/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:08:00+00:00",
+      "service": "orders-api",
+      "metric": "db_cpu_normal",
+      "value": 45,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T12:10:00+00:00",
+      "service": "orders-api",
+      "metric": "service_error_rate",
+      "value": 0.1006,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:10:00+00:00",
+      "service": "orders-api",
+      "metric": "service_p95_latency_ms",
+      "value": 2309,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:10:00+00:00",
+      "service": "orders-api",
+      "metric": "pgbouncer_waiting_clients",
+      "value": 110,
+      "unit": "clients"
+    },
+    {
+      "timestamp": "2026-01-15T12:10:00+00:00",
+      "service": "orders-api",
+      "metric": "retry_timeout_logs",
+      "value": 90,
+      "unit": "retries/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:10:00+00:00",
+      "service": "orders-api",
+      "metric": "db_cpu_normal",
+      "value": 48,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T12:12:00+00:00",
+      "service": "orders-api",
+      "metric": "service_error_rate",
+      "value": 0.0715,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:12:00+00:00",
+      "service": "orders-api",
+      "metric": "service_p95_latency_ms",
+      "value": 7145,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:12:00+00:00",
+      "service": "orders-api",
+      "metric": "pgbouncer_waiting_clients",
+      "value": 128,
+      "unit": "clients"
+    },
+    {
+      "timestamp": "2026-01-15T12:12:00+00:00",
+      "service": "orders-api",
+      "metric": "retry_timeout_logs",
+      "value": 105,
+      "unit": "retries/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:12:00+00:00",
+      "service": "orders-api",
+      "metric": "db_cpu_normal",
+      "value": 36,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T12:14:00+00:00",
+      "service": "orders-api",
+      "metric": "service_error_rate",
+      "value": 0.1351,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:14:00+00:00",
+      "service": "orders-api",
+      "metric": "service_p95_latency_ms",
+      "value": 5982,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:14:00+00:00",
+      "service": "orders-api",
+      "metric": "pgbouncer_waiting_clients",
+      "value": 146,
+      "unit": "clients"
+    },
+    {
+      "timestamp": "2026-01-15T12:14:00+00:00",
+      "service": "orders-api",
+      "metric": "retry_timeout_logs",
+      "value": 120,
+      "unit": "retries/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:14:00+00:00",
+      "service": "orders-api",
+      "metric": "db_cpu_normal",
+      "value": 39,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T12:16:00+00:00",
+      "service": "orders-api",
+      "metric": "service_error_rate",
+      "value": 0.0915,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:16:00+00:00",
+      "service": "orders-api",
+      "metric": "service_p95_latency_ms",
+      "value": 8146,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:16:00+00:00",
+      "service": "orders-api",
+      "metric": "pgbouncer_waiting_clients",
+      "value": 146,
+      "unit": "clients"
+    },
+    {
+      "timestamp": "2026-01-15T12:16:00+00:00",
+      "service": "orders-api",
+      "metric": "retry_timeout_logs",
+      "value": 120,
+      "unit": "retries/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:16:00+00:00",
+      "service": "orders-api",
+      "metric": "db_cpu_normal",
+      "value": 39,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T12:18:00+00:00",
+      "service": "orders-api",
+      "metric": "service_error_rate",
+      "value": 0.0825,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:18:00+00:00",
+      "service": "orders-api",
+      "metric": "service_p95_latency_ms",
+      "value": 4091,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:18:00+00:00",
+      "service": "orders-api",
+      "metric": "pgbouncer_waiting_clients",
+      "value": 146,
+      "unit": "clients"
+    },
+    {
+      "timestamp": "2026-01-15T12:18:00+00:00",
+      "service": "orders-api",
+      "metric": "retry_timeout_logs",
+      "value": 120,
+      "unit": "retries/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:18:00+00:00",
+      "service": "orders-api",
+      "metric": "db_cpu_normal",
+      "value": 36,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T12:20:00+00:00",
+      "service": "orders-api",
+      "metric": "service_error_rate",
+      "value": 0.1399,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:20:00+00:00",
+      "service": "orders-api",
+      "metric": "service_p95_latency_ms",
+      "value": 2873,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:20:00+00:00",
+      "service": "orders-api",
+      "metric": "pgbouncer_waiting_clients",
+      "value": 146,
+      "unit": "clients"
+    },
+    {
+      "timestamp": "2026-01-15T12:20:00+00:00",
+      "service": "orders-api",
+      "metric": "retry_timeout_logs",
+      "value": 120,
+      "unit": "retries/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:20:00+00:00",
+      "service": "orders-api",
+      "metric": "db_cpu_normal",
+      "value": 36,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T12:22:00+00:00",
+      "service": "orders-api",
+      "metric": "service_error_rate",
+      "value": 0.102,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:22:00+00:00",
+      "service": "orders-api",
+      "metric": "service_p95_latency_ms",
+      "value": 7402,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:22:00+00:00",
+      "service": "orders-api",
+      "metric": "pgbouncer_waiting_clients",
+      "value": 146,
+      "unit": "clients"
+    },
+    {
+      "timestamp": "2026-01-15T12:22:00+00:00",
+      "service": "orders-api",
+      "metric": "retry_timeout_logs",
+      "value": 120,
+      "unit": "retries/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:22:00+00:00",
+      "service": "orders-api",
+      "metric": "db_cpu_normal",
+      "value": 48,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T12:24:00+00:00",
+      "service": "orders-api",
+      "metric": "service_error_rate",
+      "value": 0.1329,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:24:00+00:00",
+      "service": "orders-api",
+      "metric": "service_p95_latency_ms",
+      "value": 4874,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:24:00+00:00",
+      "service": "orders-api",
+      "metric": "pgbouncer_waiting_clients",
+      "value": 146,
+      "unit": "clients"
+    },
+    {
+      "timestamp": "2026-01-15T12:24:00+00:00",
+      "service": "orders-api",
+      "metric": "retry_timeout_logs",
+      "value": 120,
+      "unit": "retries/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:24:00+00:00",
+      "service": "orders-api",
+      "metric": "db_cpu_normal",
+      "value": 45,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T12:26:00+00:00",
+      "service": "orders-api",
+      "metric": "service_error_rate",
+      "value": 0.1027,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:26:00+00:00",
+      "service": "orders-api",
+      "metric": "service_p95_latency_ms",
+      "value": 6858,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:26:00+00:00",
+      "service": "orders-api",
+      "metric": "pgbouncer_waiting_clients",
+      "value": 146,
+      "unit": "clients"
+    },
+    {
+      "timestamp": "2026-01-15T12:26:00+00:00",
+      "service": "orders-api",
+      "metric": "retry_timeout_logs",
+      "value": 120,
+      "unit": "retries/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:26:00+00:00",
+      "service": "orders-api",
+      "metric": "db_cpu_normal",
+      "value": 48,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T12:28:00+00:00",
+      "service": "orders-api",
+      "metric": "service_error_rate",
+      "value": 0.1289,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:28:00+00:00",
+      "service": "orders-api",
+      "metric": "service_p95_latency_ms",
+      "value": 4396,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:28:00+00:00",
+      "service": "orders-api",
+      "metric": "pgbouncer_waiting_clients",
+      "value": 146,
+      "unit": "clients"
+    },
+    {
+      "timestamp": "2026-01-15T12:28:00+00:00",
+      "service": "orders-api",
+      "metric": "retry_timeout_logs",
+      "value": 120,
+      "unit": "retries/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:28:00+00:00",
+      "service": "orders-api",
+      "metric": "db_cpu_normal",
+      "value": 51,
+      "unit": "percent"
+    }
+  ],
+  "traces": [
+    {
+      "timestamp": "2026-01-15T11:58:00+00:00",
+      "service": "orders-api",
+      "operation": "handle_request",
+      "duration_ms": 180,
+      "status": "OK",
+      "trace_id": "0121f3d0f4c32f74",
+      "span_id": "span-0-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T11:58:01+00:00",
+      "service": "pgbouncer",
+      "operation": "dependency_call",
+      "duration_ms": 79,
+      "status": "OK",
+      "trace_id": "0121f3d0f4c32f74",
+      "span_id": "span-0-1",
+      "parent_span_id": "span-0-0"
+    },
+    {
+      "timestamp": "2026-01-15T12:01:00+00:00",
+      "service": "orders-api",
+      "operation": "handle_request",
+      "duration_ms": 351,
+      "status": "OK",
+      "trace_id": "c5221c7392029956",
+      "span_id": "span-1-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T12:01:01+00:00",
+      "service": "pgbouncer",
+      "operation": "dependency_call",
+      "duration_ms": 165,
+      "status": "OK",
+      "trace_id": "c5221c7392029956",
+      "span_id": "span-1-1",
+      "parent_span_id": "span-1-0"
+    },
+    {
+      "timestamp": "2026-01-15T12:04:00+00:00",
+      "service": "orders-api",
+      "operation": "handle_request",
+      "duration_ms": 407,
+      "status": "OK",
+      "trace_id": "fa328f16c9199967",
+      "span_id": "span-2-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T12:04:01+00:00",
+      "service": "pgbouncer",
+      "operation": "dependency_call",
+      "duration_ms": 286,
+      "status": "OK",
+      "trace_id": "fa328f16c9199967",
+      "span_id": "span-2-1",
+      "parent_span_id": "span-2-0"
+    },
+    {
+      "timestamp": "2026-01-15T12:07:00+00:00",
+      "service": "orders-api",
+      "operation": "handle_request",
+      "duration_ms": 2368,
+      "status": "ERROR",
+      "trace_id": "00c3c0ebe8ac714e",
+      "span_id": "span-3-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T12:07:01+00:00",
+      "service": "pgbouncer",
+      "operation": "dependency_call",
+      "duration_ms": 1509,
+      "status": "OK",
+      "trace_id": "00c3c0ebe8ac714e",
+      "span_id": "span-3-1",
+      "parent_span_id": "span-3-0"
+    },
+    {
+      "timestamp": "2026-01-15T12:10:00+00:00",
+      "service": "orders-api",
+      "operation": "handle_request",
+      "duration_ms": 1492,
+      "status": "ERROR",
+      "trace_id": "ccad5c94efe135c1",
+      "span_id": "span-4-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T12:10:01+00:00",
+      "service": "pgbouncer",
+      "operation": "dependency_call",
+      "duration_ms": 992,
+      "status": "ERROR",
+      "trace_id": "ccad5c94efe135c1",
+      "span_id": "span-4-1",
+      "parent_span_id": "span-4-0"
+    },
+    {
+      "timestamp": "2026-01-15T12:13:00+00:00",
+      "service": "orders-api",
+      "operation": "handle_request",
+      "duration_ms": 1922,
+      "status": "ERROR",
+      "trace_id": "22467e826fd53ade",
+      "span_id": "span-5-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T12:13:01+00:00",
+      "service": "pgbouncer",
+      "operation": "dependency_call",
+      "duration_ms": 1356,
+      "status": "ERROR",
+      "trace_id": "22467e826fd53ade",
+      "span_id": "span-5-1",
+      "parent_span_id": "span-5-0"
+    }
+  ]
+}

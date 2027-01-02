@@ -1,0 +1,806 @@
+{
+  "schema_version": "incidentforge.evidence.v1",
+  "incident_id": "ifg-b9a03d871e",
+  "started_at": "2026-01-15T10:58:00+00:00",
+  "service": "payments-consumer",
+  "severity": "SEV2",
+  "impact": "Payment confirmation events are delayed by 18 to 24 minutes.",
+  "logs": [
+    {
+      "timestamp": "2026-01-15T10:58:00+00:00",
+      "level": "WARN",
+      "service": "schema-registry",
+      "message": "checkout.payment_authorized.v7 registered",
+      "trace_id": "e75b1bd6b95d2661"
+    },
+    {
+      "timestamp": "2026-01-15T10:59:00+00:00",
+      "level": "INFO",
+      "service": "change-feed",
+      "message": "A Kafka broker leader election occurred earlier in the hour."
+    },
+    {
+      "timestamp": "2026-01-15T11:00:00+00:00",
+      "level": "INFO",
+      "service": "worker-pool",
+      "message": "request sample accepted"
+    },
+    {
+      "timestamp": "2026-01-15T11:01:00+00:00",
+      "level": "INFO",
+      "service": "worker-pool",
+      "message": "rate limiter budget healthy"
+    },
+    {
+      "timestamp": "2026-01-15T11:02:00+00:00",
+      "level": "WARN",
+      "service": "payments-consumer",
+      "message": "first decode error",
+      "trace_id": "f53f902c683b8124"
+    },
+    {
+      "timestamp": "2026-01-15T11:04:00+00:00",
+      "level": "INFO",
+      "service": "worker-pool",
+      "message": "health check passed"
+    },
+    {
+      "timestamp": "2026-01-15T11:05:00+00:00",
+      "level": "INFO",
+      "service": "payments-consumer",
+      "message": "health check passed"
+    },
+    {
+      "timestamp": "2026-01-15T11:06:00+00:00",
+      "level": "WARN",
+      "service": "kafka",
+      "message": "lag crosses 10000 offsets",
+      "trace_id": "2b6613e8ece32bba"
+    },
+    {
+      "timestamp": "2026-01-15T11:07:00+00:00",
+      "level": "INFO",
+      "service": "change-feed",
+      "message": "A checkout-api deploy completed four minutes before the page fired."
+    },
+    {
+      "timestamp": "2026-01-15T11:08:00+00:00",
+      "level": "INFO",
+      "service": "edge-router",
+      "message": "health check passed"
+    },
+    {
+      "timestamp": "2026-01-15T11:12:00+00:00",
+      "level": "ERROR",
+      "service": "pagerduty",
+      "message": "SEV2 alert triggered",
+      "trace_id": "4175bba3e46d470d"
+    },
+    {
+      "timestamp": "2026-01-15T11:13:00+00:00",
+      "level": "INFO",
+      "service": "payments-consumer",
+      "message": "rate limiter budget healthy"
+    },
+    {
+      "timestamp": "2026-01-15T11:14:00+00:00",
+      "level": "WARN",
+      "service": "payments-consumer",
+      "message": "rate limiter budget healthy"
+    },
+    {
+      "timestamp": "2026-01-15T11:16:00+00:00",
+      "level": "INFO",
+      "service": "edge-router",
+      "message": "rate limiter budget healthy"
+    },
+    {
+      "timestamp": "2026-01-15T11:18:00+00:00",
+      "level": "INFO",
+      "service": "worker-pool",
+      "message": "rate limiter budget healthy"
+    },
+    {
+      "timestamp": "2026-01-15T11:21:00+00:00",
+      "level": "INFO",
+      "service": "edge-router",
+      "message": "background refresh completed"
+    },
+    {
+      "timestamp": "2026-01-15T11:26:00+00:00",
+      "level": "WARN",
+      "service": "payments-consumer",
+      "message": "request sample accepted"
+    },
+    {
+      "timestamp": "2026-01-15T11:28:00+00:00",
+      "level": "INFO",
+      "service": "payments-consumer",
+      "message": "rate limiter budget healthy"
+    }
+  ],
+  "metrics": [
+    {
+      "timestamp": "2026-01-15T10:58:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_error_rate",
+      "value": 0.01,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T10:58:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_p95_latency_ms",
+      "value": 180,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T10:58:00+00:00",
+      "service": "payments-consumer",
+      "metric": "consumer_lag_spike",
+      "value": 180,
+      "unit": "offsets"
+    },
+    {
+      "timestamp": "2026-01-15T10:58:00+00:00",
+      "service": "payments-consumer",
+      "metric": "deserialize_errors",
+      "value": 0,
+      "unit": "errors/min"
+    },
+    {
+      "timestamp": "2026-01-15T10:58:00+00:00",
+      "service": "payments-consumer",
+      "metric": "stable_broker_cpu",
+      "value": 33,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T11:00:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_error_rate",
+      "value": 0.0225,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:00:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_p95_latency_ms",
+      "value": 802,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:00:00+00:00",
+      "service": "payments-consumer",
+      "metric": "consumer_lag_spike",
+      "value": 1008,
+      "unit": "offsets"
+    },
+    {
+      "timestamp": "2026-01-15T11:00:00+00:00",
+      "service": "payments-consumer",
+      "metric": "deserialize_errors",
+      "value": 11,
+      "unit": "errors/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:00:00+00:00",
+      "service": "payments-consumer",
+      "metric": "stable_broker_cpu",
+      "value": 30,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T11:02:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_error_rate",
+      "value": 0.041,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:02:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_p95_latency_ms",
+      "value": 1429,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:02:00+00:00",
+      "service": "payments-consumer",
+      "metric": "consumer_lag_spike",
+      "value": 3492,
+      "unit": "offsets"
+    },
+    {
+      "timestamp": "2026-01-15T11:02:00+00:00",
+      "service": "payments-consumer",
+      "metric": "deserialize_errors",
+      "value": 22,
+      "unit": "errors/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:02:00+00:00",
+      "service": "payments-consumer",
+      "metric": "stable_broker_cpu",
+      "value": 31,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T11:04:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_error_rate",
+      "value": 0.0469,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:04:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_p95_latency_ms",
+      "value": 3616,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:04:00+00:00",
+      "service": "payments-consumer",
+      "metric": "consumer_lag_spike",
+      "value": 7633,
+      "unit": "offsets"
+    },
+    {
+      "timestamp": "2026-01-15T11:04:00+00:00",
+      "service": "payments-consumer",
+      "metric": "deserialize_errors",
+      "value": 34,
+      "unit": "errors/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:04:00+00:00",
+      "service": "payments-consumer",
+      "metric": "stable_broker_cpu",
+      "value": 30,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T11:06:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_error_rate",
+      "value": 0.0699,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:06:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_p95_latency_ms",
+      "value": 1471,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:06:00+00:00",
+      "service": "payments-consumer",
+      "metric": "consumer_lag_spike",
+      "value": 13430,
+      "unit": "offsets"
+    },
+    {
+      "timestamp": "2026-01-15T11:06:00+00:00",
+      "service": "payments-consumer",
+      "metric": "deserialize_errors",
+      "value": 45,
+      "unit": "errors/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:06:00+00:00",
+      "service": "payments-consumer",
+      "metric": "stable_broker_cpu",
+      "value": 30,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T11:08:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_error_rate",
+      "value": 0.0731,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:08:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_p95_latency_ms",
+      "value": 2306,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:08:00+00:00",
+      "service": "payments-consumer",
+      "metric": "consumer_lag_spike",
+      "value": 20883,
+      "unit": "offsets"
+    },
+    {
+      "timestamp": "2026-01-15T11:08:00+00:00",
+      "service": "payments-consumer",
+      "metric": "deserialize_errors",
+      "value": 56,
+      "unit": "errors/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:08:00+00:00",
+      "service": "payments-consumer",
+      "metric": "stable_broker_cpu",
+      "value": 40,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T11:10:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_error_rate",
+      "value": 0.0712,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:10:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_p95_latency_ms",
+      "value": 6740,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:10:00+00:00",
+      "service": "payments-consumer",
+      "metric": "consumer_lag_spike",
+      "value": 29992,
+      "unit": "offsets"
+    },
+    {
+      "timestamp": "2026-01-15T11:10:00+00:00",
+      "service": "payments-consumer",
+      "metric": "deserialize_errors",
+      "value": 68,
+      "unit": "errors/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:10:00+00:00",
+      "service": "payments-consumer",
+      "metric": "stable_broker_cpu",
+      "value": 37,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T11:12:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_error_rate",
+      "value": 0.1161,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:12:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_p95_latency_ms",
+      "value": 4721,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:12:00+00:00",
+      "service": "payments-consumer",
+      "metric": "consumer_lag_spike",
+      "value": 40758,
+      "unit": "offsets"
+    },
+    {
+      "timestamp": "2026-01-15T11:12:00+00:00",
+      "service": "payments-consumer",
+      "metric": "deserialize_errors",
+      "value": 79,
+      "unit": "errors/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:12:00+00:00",
+      "service": "payments-consumer",
+      "metric": "stable_broker_cpu",
+      "value": 39,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T11:14:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_error_rate",
+      "value": 0.1014,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:14:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_p95_latency_ms",
+      "value": 7154,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:14:00+00:00",
+      "service": "payments-consumer",
+      "metric": "consumer_lag_spike",
+      "value": 53180,
+      "unit": "offsets"
+    },
+    {
+      "timestamp": "2026-01-15T11:14:00+00:00",
+      "service": "payments-consumer",
+      "metric": "deserialize_errors",
+      "value": 90,
+      "unit": "errors/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:14:00+00:00",
+      "service": "payments-consumer",
+      "metric": "stable_broker_cpu",
+      "value": 31,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T11:16:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_error_rate",
+      "value": 0.1106,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:16:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_p95_latency_ms",
+      "value": 2465,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:16:00+00:00",
+      "service": "payments-consumer",
+      "metric": "consumer_lag_spike",
+      "value": 53180,
+      "unit": "offsets"
+    },
+    {
+      "timestamp": "2026-01-15T11:16:00+00:00",
+      "service": "payments-consumer",
+      "metric": "deserialize_errors",
+      "value": 90,
+      "unit": "errors/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:16:00+00:00",
+      "service": "payments-consumer",
+      "metric": "stable_broker_cpu",
+      "value": 33,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T11:18:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_error_rate",
+      "value": 0.0977,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:18:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_p95_latency_ms",
+      "value": 3680,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:18:00+00:00",
+      "service": "payments-consumer",
+      "metric": "consumer_lag_spike",
+      "value": 53180,
+      "unit": "offsets"
+    },
+    {
+      "timestamp": "2026-01-15T11:18:00+00:00",
+      "service": "payments-consumer",
+      "metric": "deserialize_errors",
+      "value": 90,
+      "unit": "errors/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:18:00+00:00",
+      "service": "payments-consumer",
+      "metric": "stable_broker_cpu",
+      "value": 34,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T11:20:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_error_rate",
+      "value": 0.0905,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:20:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_p95_latency_ms",
+      "value": 5126,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:20:00+00:00",
+      "service": "payments-consumer",
+      "metric": "consumer_lag_spike",
+      "value": 53180,
+      "unit": "offsets"
+    },
+    {
+      "timestamp": "2026-01-15T11:20:00+00:00",
+      "service": "payments-consumer",
+      "metric": "deserialize_errors",
+      "value": 90,
+      "unit": "errors/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:20:00+00:00",
+      "service": "payments-consumer",
+      "metric": "stable_broker_cpu",
+      "value": 37,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T11:22:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_error_rate",
+      "value": 0.126,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:22:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_p95_latency_ms",
+      "value": 4337,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:22:00+00:00",
+      "service": "payments-consumer",
+      "metric": "consumer_lag_spike",
+      "value": 53180,
+      "unit": "offsets"
+    },
+    {
+      "timestamp": "2026-01-15T11:22:00+00:00",
+      "service": "payments-consumer",
+      "metric": "deserialize_errors",
+      "value": 90,
+      "unit": "errors/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:22:00+00:00",
+      "service": "payments-consumer",
+      "metric": "stable_broker_cpu",
+      "value": 36,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T11:24:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_error_rate",
+      "value": 0.1343,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:24:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_p95_latency_ms",
+      "value": 3019,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:24:00+00:00",
+      "service": "payments-consumer",
+      "metric": "consumer_lag_spike",
+      "value": 53180,
+      "unit": "offsets"
+    },
+    {
+      "timestamp": "2026-01-15T11:24:00+00:00",
+      "service": "payments-consumer",
+      "metric": "deserialize_errors",
+      "value": 90,
+      "unit": "errors/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:24:00+00:00",
+      "service": "payments-consumer",
+      "metric": "stable_broker_cpu",
+      "value": 33,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T11:26:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_error_rate",
+      "value": 0.123,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:26:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_p95_latency_ms",
+      "value": 2158,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:26:00+00:00",
+      "service": "payments-consumer",
+      "metric": "consumer_lag_spike",
+      "value": 53180,
+      "unit": "offsets"
+    },
+    {
+      "timestamp": "2026-01-15T11:26:00+00:00",
+      "service": "payments-consumer",
+      "metric": "deserialize_errors",
+      "value": 90,
+      "unit": "errors/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:26:00+00:00",
+      "service": "payments-consumer",
+      "metric": "stable_broker_cpu",
+      "value": 34,
+      "unit": "percent"
+    },
+    {
+      "timestamp": "2026-01-15T11:28:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_error_rate",
+      "value": 0.1362,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:28:00+00:00",
+      "service": "payments-consumer",
+      "metric": "service_p95_latency_ms",
+      "value": 5879,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:28:00+00:00",
+      "service": "payments-consumer",
+      "metric": "consumer_lag_spike",
+      "value": 53180,
+      "unit": "offsets"
+    },
+    {
+      "timestamp": "2026-01-15T11:28:00+00:00",
+      "service": "payments-consumer",
+      "metric": "deserialize_errors",
+      "value": 90,
+      "unit": "errors/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:28:00+00:00",
+      "service": "payments-consumer",
+      "metric": "stable_broker_cpu",
+      "value": 34,
+      "unit": "percent"
+    }
+  ],
+  "traces": [
+    {
+      "timestamp": "2026-01-15T10:58:00+00:00",
+      "service": "payments-consumer",
+      "operation": "handle_request",
+      "duration_ms": 348,
+      "status": "OK",
+      "trace_id": "e75b1bd6b95d2661",
+      "span_id": "span-0-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T10:58:01+00:00",
+      "service": "schema-registry",
+      "operation": "dependency_call",
+      "duration_ms": 160,
+      "status": "OK",
+      "trace_id": "e75b1bd6b95d2661",
+      "span_id": "span-0-1",
+      "parent_span_id": "span-0-0"
+    },
+    {
+      "timestamp": "2026-01-15T11:01:00+00:00",
+      "service": "payments-consumer",
+      "operation": "handle_request",
+      "duration_ms": 228,
+      "status": "OK",
+      "trace_id": "c1b63a053b8ef3fa",
+      "span_id": "span-1-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T11:01:01+00:00",
+      "service": "schema-registry",
+      "operation": "dependency_call",
+      "duration_ms": 156,
+      "status": "OK",
+      "trace_id": "c1b63a053b8ef3fa",
+      "span_id": "span-1-1",
+      "parent_span_id": "span-1-0"
+    },
+    {
+      "timestamp": "2026-01-15T11:04:00+00:00",
+      "service": "payments-consumer",
+      "operation": "handle_request",
+      "duration_ms": 131,
+      "status": "OK",
+      "trace_id": "bb972af85676aed4",
+      "span_id": "span-2-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T11:04:01+00:00",
+      "service": "schema-registry",
+      "operation": "dependency_call",
+      "duration_ms": 86,
+      "status": "OK",
+      "trace_id": "bb972af85676aed4",
+      "span_id": "span-2-1",
+      "parent_span_id": "span-2-0"
+    },
+    {
+      "timestamp": "2026-01-15T11:07:00+00:00",
+      "service": "payments-consumer",
+      "operation": "handle_request",
+      "duration_ms": 2571,
+      "status": "ERROR",
+      "trace_id": "3313e8257d6d451d",
+      "span_id": "span-3-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T11:07:01+00:00",
+      "service": "schema-registry",
+      "operation": "dependency_call",
+      "duration_ms": 1581,
+      "status": "OK",
+      "trace_id": "3313e8257d6d451d",
+      "span_id": "span-3-1",
+      "parent_span_id": "span-3-0"
+    },
+    {
+      "timestamp": "2026-01-15T11:10:00+00:00",
+      "service": "payments-consumer",
+      "operation": "handle_request",
+      "duration_ms": 3258,
+      "status": "ERROR",
+      "trace_id": "f53f902c683b8124",
+      "span_id": "span-4-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T11:10:01+00:00",
+      "service": "schema-registry",
+      "operation": "dependency_call",
+      "duration_ms": 1974,
+      "status": "ERROR",
+      "trace_id": "f53f902c683b8124",
+      "span_id": "span-4-1",
+      "parent_span_id": "span-4-0"
+    },
+    {
+      "timestamp": "2026-01-15T11:13:00+00:00",
+      "service": "payments-consumer",
+      "operation": "handle_request",
+      "duration_ms": 3130,
+      "status": "ERROR",
+      "trace_id": "9d2f5a15eb8e4b3b",
+      "span_id": "span-5-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T11:13:01+00:00",
+      "service": "schema-registry",
+      "operation": "dependency_call",
+      "duration_ms": 1547,
+      "status": "ERROR",
+      "trace_id": "9d2f5a15eb8e4b3b",
+      "span_id": "span-5-1",
+      "parent_span_id": "span-5-0"
+    }
+  ]
+}

@@ -29,7 +29,7 @@ SCENARIOS: tuple[ScenarioDefinition, ...] = (
                 "consumer_lag_spike",
                 "metrics",
                 'sum(kafka_consumer_lag{group="payments-consumer"})',
-                "Lag rises from 180 to more than 52000 offsets after 10:08 UTC.",
+                "Lag rises from 180 to more than 52000 offsets after minute eight.",
             ),
             EvidenceSignal(
                 "deserialize_errors",
@@ -146,7 +146,12 @@ SCENARIOS: tuple[ScenarioDefinition, ...] = (
             "add regression test",
         ),
         timeline=(
-            TimelineEvent(0, "orders-api", "inventory retries increase", "retry_timeout_logs"),
+            TimelineEvent(
+                0,
+                "orders-api",
+                "inventory retries increase without pool releases",
+                "retry_timeout_logs",
+            ),
             TimelineEvent(6, "pgbouncer", "waiting clients rise", "pgbouncer_waiting_clients"),
             TimelineEvent(9, "orders-api", "5xx errors breach SLO", "error rate"),
             TimelineEvent(13, "pagerduty", "SEV1 alert triggered", "latency and errors"),
@@ -218,7 +223,12 @@ SCENARIOS: tuple[ScenarioDefinition, ...] = (
             "scheduler guardrail",
         ),
         timeline=(
-            TimelineEvent(0, "gitlab", "DAG config deployed", "catchup=True"),
+            TimelineEvent(
+                0,
+                "gitlab",
+                "DAG deployed with catchup=True and start_date=2025-01-01",
+                "catchup=True",
+            ),
             TimelineEvent(3, "airflow-scheduler", "historical runs queued", "queued_dag_runs"),
             TimelineEvent(11, "revenue-etl", "freshness SLA warning", "stale partition"),
             TimelineEvent(18, "pagerduty", "SEV2 alert triggered", "freshness breach"),

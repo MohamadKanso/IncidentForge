@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-7%20passing-f4f4f0?style=for-the-badge">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-9%20passing-f4f4f0?style=for-the-badge">
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Apache%202.0-f4f4f0?style=for-the-badge"></a>
   <img alt="Python" src="https://img.shields.io/badge/python-3.10+-ff2a2a?style=for-the-badge">
 </p>
@@ -22,12 +22,20 @@ full production stack. Generate an incident bundle, hand it to an agent, then sc
 the agent's RCA against ground truth for root cause, evidence, remediation, and
 red-herring resistance.
 
-The visual system uses a monochrome, dot-matrix, transparent-panel aesthetic inspired
-by industrial product interfaces. It is not affiliated with Nothing Technology Ltd.
+## Try an investigation
 
-The browser lab needs no installation. Pick one of the four real built-in scenarios,
-inspect its generated metrics, logs, traces, alert, and runbook, then write an RCA and
-run the same transparent scoring contract used by the Python package.
+Pick the most likely cause from a timeline of events. The browser tracks your
+first answer on each of four cases and explains why a false lead fails.
+
+To test an agent, download the case evidence or use `agent_evidence.json`
+from a generated bundle. Give the agent only that file. Ask it to identify
+the service, cause, supporting observations and recovery steps. Paste its
+answer into [Score a report](https://mohamadkanso.github.io/IncidentForge/#lab)
+for the matching built-in case. For custom seeds, use the CLI with the matching
+ground truth. The grader measures term coverage and can miss paraphrases.
+
+The cases are synthetic. Answer keys are public in the full bundle and site
+source, so use this as a practice set.
 
 <p align="center">
   <img src="docs/assets/report-preview.png" alt="IncidentForge generated RCA report" width="880">
@@ -42,6 +50,7 @@ whether an AI SRE agent can investigate rather than hallucinate.
 
 Each generated bundle includes:
 
+- `agent_evidence.json` - observations for the agent without grader annotations
 - `alert.json` - production-style alert metadata
 - `metrics.csv` - time-series evidence and impact signals
 - `logs.jsonl` - service logs, causal events, and red herrings

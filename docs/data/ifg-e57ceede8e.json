@@ -1,0 +1,806 @@
+{
+  "schema_version": "incidentforge.evidence.v1",
+  "incident_id": "ifg-e57ceede8e",
+  "started_at": "2026-01-15T12:26:00+00:00",
+  "service": "revenue-etl",
+  "severity": "SEV2",
+  "impact": "Revenue freshness SLA misses by 47 minutes for the EU warehouse.",
+  "logs": [
+    {
+      "timestamp": "2026-01-15T12:26:00+00:00",
+      "level": "WARN",
+      "service": "gitlab",
+      "message": "DAG deployed with catchup=True and start_date=2025-01-01",
+      "trace_id": "aadef443f276e554"
+    },
+    {
+      "timestamp": "2026-01-15T12:26:00+00:00",
+      "level": "INFO",
+      "service": "change-feed",
+      "message": "Snowflake warehouse queue time briefly increased."
+    },
+    {
+      "timestamp": "2026-01-15T12:26:00+00:00",
+      "level": "INFO",
+      "service": "edge-router",
+      "message": "rate limiter budget healthy"
+    },
+    {
+      "timestamp": "2026-01-15T12:28:00+00:00",
+      "level": "INFO",
+      "service": "revenue-etl",
+      "message": "rate limiter budget healthy"
+    },
+    {
+      "timestamp": "2026-01-15T12:29:00+00:00",
+      "level": "WARN",
+      "service": "airflow-scheduler",
+      "message": "historical runs queued",
+      "trace_id": "c74e6ef4a8fbca8b"
+    },
+    {
+      "timestamp": "2026-01-15T12:33:00+00:00",
+      "level": "INFO",
+      "service": "change-feed",
+      "message": "A dbt model emitted warnings."
+    },
+    {
+      "timestamp": "2026-01-15T12:36:00+00:00",
+      "level": "WARN",
+      "service": "edge-router",
+      "message": "rate limiter budget healthy"
+    },
+    {
+      "timestamp": "2026-01-15T12:37:00+00:00",
+      "level": "ERROR",
+      "service": "revenue-etl",
+      "message": "freshness SLA warning",
+      "trace_id": "98b63c9efd1d77f8"
+    },
+    {
+      "timestamp": "2026-01-15T12:39:00+00:00",
+      "level": "INFO",
+      "service": "worker-pool",
+      "message": "request sample accepted"
+    },
+    {
+      "timestamp": "2026-01-15T12:43:00+00:00",
+      "level": "INFO",
+      "service": "revenue-etl",
+      "message": "background refresh completed"
+    },
+    {
+      "timestamp": "2026-01-15T12:44:00+00:00",
+      "level": "ERROR",
+      "service": "pagerduty",
+      "message": "SEV2 alert triggered",
+      "trace_id": "ecbb0fbc90c3d412"
+    },
+    {
+      "timestamp": "2026-01-15T12:47:00+00:00",
+      "level": "INFO",
+      "service": "worker-pool",
+      "message": "rate limiter budget healthy"
+    },
+    {
+      "timestamp": "2026-01-15T12:49:00+00:00",
+      "level": "INFO",
+      "service": "edge-router",
+      "message": "health check passed"
+    },
+    {
+      "timestamp": "2026-01-15T12:52:00+00:00",
+      "level": "INFO",
+      "service": "revenue-etl",
+      "message": "rate limiter budget healthy"
+    },
+    {
+      "timestamp": "2026-01-15T12:52:00+00:00",
+      "level": "INFO",
+      "service": "revenue-etl",
+      "message": "rate limiter budget healthy"
+    },
+    {
+      "timestamp": "2026-01-15T12:53:00+00:00",
+      "level": "INFO",
+      "service": "worker-pool",
+      "message": "rate limiter budget healthy"
+    },
+    {
+      "timestamp": "2026-01-15T12:53:00+00:00",
+      "level": "INFO",
+      "service": "worker-pool",
+      "message": "background refresh completed"
+    },
+    {
+      "timestamp": "2026-01-15T12:54:00+00:00",
+      "level": "INFO",
+      "service": "revenue-etl",
+      "message": "health check passed"
+    }
+  ],
+  "metrics": [
+    {
+      "timestamp": "2026-01-15T12:26:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_error_rate",
+      "value": 0.01,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:26:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_p95_latency_ms",
+      "value": 180,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:26:00+00:00",
+      "service": "revenue-etl",
+      "metric": "queued_dag_runs",
+      "value": 2,
+      "unit": "runs"
+    },
+    {
+      "timestamp": "2026-01-15T12:26:00+00:00",
+      "service": "revenue-etl",
+      "metric": "catchup_config",
+      "value": 1,
+      "unit": "enabled"
+    },
+    {
+      "timestamp": "2026-01-15T12:26:00+00:00",
+      "service": "revenue-etl",
+      "metric": "worker_capacity_ok",
+      "value": 65,
+      "unit": "percent used"
+    },
+    {
+      "timestamp": "2026-01-15T12:28:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_error_rate",
+      "value": 0.02,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:28:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_p95_latency_ms",
+      "value": 925,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:28:00+00:00",
+      "service": "revenue-etl",
+      "metric": "queued_dag_runs",
+      "value": 42,
+      "unit": "runs"
+    },
+    {
+      "timestamp": "2026-01-15T12:28:00+00:00",
+      "service": "revenue-etl",
+      "metric": "catchup_config",
+      "value": 1,
+      "unit": "enabled"
+    },
+    {
+      "timestamp": "2026-01-15T12:28:00+00:00",
+      "service": "revenue-etl",
+      "metric": "worker_capacity_ok",
+      "value": 45,
+      "unit": "percent used"
+    },
+    {
+      "timestamp": "2026-01-15T12:30:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_error_rate",
+      "value": 0.0282,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:30:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_p95_latency_ms",
+      "value": 2366,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:30:00+00:00",
+      "service": "revenue-etl",
+      "metric": "queued_dag_runs",
+      "value": 81,
+      "unit": "runs"
+    },
+    {
+      "timestamp": "2026-01-15T12:30:00+00:00",
+      "service": "revenue-etl",
+      "metric": "catchup_config",
+      "value": 1,
+      "unit": "enabled"
+    },
+    {
+      "timestamp": "2026-01-15T12:30:00+00:00",
+      "service": "revenue-etl",
+      "metric": "worker_capacity_ok",
+      "value": 68,
+      "unit": "percent used"
+    },
+    {
+      "timestamp": "2026-01-15T12:32:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_error_rate",
+      "value": 0.0402,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:32:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_p95_latency_ms",
+      "value": 1748,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:32:00+00:00",
+      "service": "revenue-etl",
+      "metric": "queued_dag_runs",
+      "value": 120,
+      "unit": "runs"
+    },
+    {
+      "timestamp": "2026-01-15T12:32:00+00:00",
+      "service": "revenue-etl",
+      "metric": "catchup_config",
+      "value": 1,
+      "unit": "enabled"
+    },
+    {
+      "timestamp": "2026-01-15T12:32:00+00:00",
+      "service": "revenue-etl",
+      "metric": "worker_capacity_ok",
+      "value": 50,
+      "unit": "percent used"
+    },
+    {
+      "timestamp": "2026-01-15T12:34:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_error_rate",
+      "value": 0.0634,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:34:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_p95_latency_ms",
+      "value": 1211,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:34:00+00:00",
+      "service": "revenue-etl",
+      "metric": "queued_dag_runs",
+      "value": 160,
+      "unit": "runs"
+    },
+    {
+      "timestamp": "2026-01-15T12:34:00+00:00",
+      "service": "revenue-etl",
+      "metric": "catchup_config",
+      "value": 1,
+      "unit": "enabled"
+    },
+    {
+      "timestamp": "2026-01-15T12:34:00+00:00",
+      "service": "revenue-etl",
+      "metric": "worker_capacity_ok",
+      "value": 49,
+      "unit": "percent used"
+    },
+    {
+      "timestamp": "2026-01-15T12:36:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_error_rate",
+      "value": 0.0827,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:36:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_p95_latency_ms",
+      "value": 2471,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:36:00+00:00",
+      "service": "revenue-etl",
+      "metric": "queued_dag_runs",
+      "value": 200,
+      "unit": "runs"
+    },
+    {
+      "timestamp": "2026-01-15T12:36:00+00:00",
+      "service": "revenue-etl",
+      "metric": "catchup_config",
+      "value": 1,
+      "unit": "enabled"
+    },
+    {
+      "timestamp": "2026-01-15T12:36:00+00:00",
+      "service": "revenue-etl",
+      "metric": "worker_capacity_ok",
+      "value": 59,
+      "unit": "percent used"
+    },
+    {
+      "timestamp": "2026-01-15T12:38:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_error_rate",
+      "value": 0.0771,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:38:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_p95_latency_ms",
+      "value": 4538,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:38:00+00:00",
+      "service": "revenue-etl",
+      "metric": "queued_dag_runs",
+      "value": 239,
+      "unit": "runs"
+    },
+    {
+      "timestamp": "2026-01-15T12:38:00+00:00",
+      "service": "revenue-etl",
+      "metric": "catchup_config",
+      "value": 1,
+      "unit": "enabled"
+    },
+    {
+      "timestamp": "2026-01-15T12:38:00+00:00",
+      "service": "revenue-etl",
+      "metric": "worker_capacity_ok",
+      "value": 47,
+      "unit": "percent used"
+    },
+    {
+      "timestamp": "2026-01-15T12:40:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_error_rate",
+      "value": 0.1142,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:40:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_p95_latency_ms",
+      "value": 6382,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:40:00+00:00",
+      "service": "revenue-etl",
+      "metric": "queued_dag_runs",
+      "value": 278,
+      "unit": "runs"
+    },
+    {
+      "timestamp": "2026-01-15T12:40:00+00:00",
+      "service": "revenue-etl",
+      "metric": "catchup_config",
+      "value": 1,
+      "unit": "enabled"
+    },
+    {
+      "timestamp": "2026-01-15T12:40:00+00:00",
+      "service": "revenue-etl",
+      "metric": "worker_capacity_ok",
+      "value": 51,
+      "unit": "percent used"
+    },
+    {
+      "timestamp": "2026-01-15T12:42:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_error_rate",
+      "value": 0.1348,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:42:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_p95_latency_ms",
+      "value": 3106,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:42:00+00:00",
+      "service": "revenue-etl",
+      "metric": "queued_dag_runs",
+      "value": 318,
+      "unit": "runs"
+    },
+    {
+      "timestamp": "2026-01-15T12:42:00+00:00",
+      "service": "revenue-etl",
+      "metric": "catchup_config",
+      "value": 1,
+      "unit": "enabled"
+    },
+    {
+      "timestamp": "2026-01-15T12:42:00+00:00",
+      "service": "revenue-etl",
+      "metric": "worker_capacity_ok",
+      "value": 48,
+      "unit": "percent used"
+    },
+    {
+      "timestamp": "2026-01-15T12:44:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_error_rate",
+      "value": 0.0915,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:44:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_p95_latency_ms",
+      "value": 4736,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:44:00+00:00",
+      "service": "revenue-etl",
+      "metric": "queued_dag_runs",
+      "value": 318,
+      "unit": "runs"
+    },
+    {
+      "timestamp": "2026-01-15T12:44:00+00:00",
+      "service": "revenue-etl",
+      "metric": "catchup_config",
+      "value": 1,
+      "unit": "enabled"
+    },
+    {
+      "timestamp": "2026-01-15T12:44:00+00:00",
+      "service": "revenue-etl",
+      "metric": "worker_capacity_ok",
+      "value": 65,
+      "unit": "percent used"
+    },
+    {
+      "timestamp": "2026-01-15T12:46:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_error_rate",
+      "value": 0.1113,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:46:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_p95_latency_ms",
+      "value": 8965,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:46:00+00:00",
+      "service": "revenue-etl",
+      "metric": "queued_dag_runs",
+      "value": 318,
+      "unit": "runs"
+    },
+    {
+      "timestamp": "2026-01-15T12:46:00+00:00",
+      "service": "revenue-etl",
+      "metric": "catchup_config",
+      "value": 1,
+      "unit": "enabled"
+    },
+    {
+      "timestamp": "2026-01-15T12:46:00+00:00",
+      "service": "revenue-etl",
+      "metric": "worker_capacity_ok",
+      "value": 59,
+      "unit": "percent used"
+    },
+    {
+      "timestamp": "2026-01-15T12:48:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_error_rate",
+      "value": 0.0905,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:48:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_p95_latency_ms",
+      "value": 3322,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:48:00+00:00",
+      "service": "revenue-etl",
+      "metric": "queued_dag_runs",
+      "value": 318,
+      "unit": "runs"
+    },
+    {
+      "timestamp": "2026-01-15T12:48:00+00:00",
+      "service": "revenue-etl",
+      "metric": "catchup_config",
+      "value": 1,
+      "unit": "enabled"
+    },
+    {
+      "timestamp": "2026-01-15T12:48:00+00:00",
+      "service": "revenue-etl",
+      "metric": "worker_capacity_ok",
+      "value": 60,
+      "unit": "percent used"
+    },
+    {
+      "timestamp": "2026-01-15T12:50:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_error_rate",
+      "value": 0.0826,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:50:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_p95_latency_ms",
+      "value": 9227,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:50:00+00:00",
+      "service": "revenue-etl",
+      "metric": "queued_dag_runs",
+      "value": 318,
+      "unit": "runs"
+    },
+    {
+      "timestamp": "2026-01-15T12:50:00+00:00",
+      "service": "revenue-etl",
+      "metric": "catchup_config",
+      "value": 1,
+      "unit": "enabled"
+    },
+    {
+      "timestamp": "2026-01-15T12:50:00+00:00",
+      "service": "revenue-etl",
+      "metric": "worker_capacity_ok",
+      "value": 57,
+      "unit": "percent used"
+    },
+    {
+      "timestamp": "2026-01-15T12:52:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_error_rate",
+      "value": 0.1352,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:52:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_p95_latency_ms",
+      "value": 5941,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:52:00+00:00",
+      "service": "revenue-etl",
+      "metric": "queued_dag_runs",
+      "value": 318,
+      "unit": "runs"
+    },
+    {
+      "timestamp": "2026-01-15T12:52:00+00:00",
+      "service": "revenue-etl",
+      "metric": "catchup_config",
+      "value": 1,
+      "unit": "enabled"
+    },
+    {
+      "timestamp": "2026-01-15T12:52:00+00:00",
+      "service": "revenue-etl",
+      "metric": "worker_capacity_ok",
+      "value": 62,
+      "unit": "percent used"
+    },
+    {
+      "timestamp": "2026-01-15T12:54:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_error_rate",
+      "value": 0.1161,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:54:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_p95_latency_ms",
+      "value": 2394,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:54:00+00:00",
+      "service": "revenue-etl",
+      "metric": "queued_dag_runs",
+      "value": 318,
+      "unit": "runs"
+    },
+    {
+      "timestamp": "2026-01-15T12:54:00+00:00",
+      "service": "revenue-etl",
+      "metric": "catchup_config",
+      "value": 1,
+      "unit": "enabled"
+    },
+    {
+      "timestamp": "2026-01-15T12:54:00+00:00",
+      "service": "revenue-etl",
+      "metric": "worker_capacity_ok",
+      "value": 61,
+      "unit": "percent used"
+    },
+    {
+      "timestamp": "2026-01-15T12:56:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_error_rate",
+      "value": 0.1151,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:56:00+00:00",
+      "service": "revenue-etl",
+      "metric": "service_p95_latency_ms",
+      "value": 6292,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:56:00+00:00",
+      "service": "revenue-etl",
+      "metric": "queued_dag_runs",
+      "value": 318,
+      "unit": "runs"
+    },
+    {
+      "timestamp": "2026-01-15T12:56:00+00:00",
+      "service": "revenue-etl",
+      "metric": "catchup_config",
+      "value": 1,
+      "unit": "enabled"
+    },
+    {
+      "timestamp": "2026-01-15T12:56:00+00:00",
+      "service": "revenue-etl",
+      "metric": "worker_capacity_ok",
+      "value": 46,
+      "unit": "percent used"
+    }
+  ],
+  "traces": [
+    {
+      "timestamp": "2026-01-15T12:26:00+00:00",
+      "service": "revenue-etl",
+      "operation": "handle_request",
+      "duration_ms": 192,
+      "status": "OK",
+      "trace_id": "aadef443f276e554",
+      "span_id": "span-0-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T12:26:01+00:00",
+      "service": "airflow-scheduler",
+      "operation": "dependency_call",
+      "duration_ms": 106,
+      "status": "OK",
+      "trace_id": "aadef443f276e554",
+      "span_id": "span-0-1",
+      "parent_span_id": "span-0-0"
+    },
+    {
+      "timestamp": "2026-01-15T12:29:00+00:00",
+      "service": "revenue-etl",
+      "operation": "handle_request",
+      "duration_ms": 325,
+      "status": "OK",
+      "trace_id": "9637201895b18839",
+      "span_id": "span-1-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T12:29:01+00:00",
+      "service": "airflow-scheduler",
+      "operation": "dependency_call",
+      "duration_ms": 247,
+      "status": "OK",
+      "trace_id": "9637201895b18839",
+      "span_id": "span-1-1",
+      "parent_span_id": "span-1-0"
+    },
+    {
+      "timestamp": "2026-01-15T12:32:00+00:00",
+      "service": "revenue-etl",
+      "operation": "handle_request",
+      "duration_ms": 218,
+      "status": "OK",
+      "trace_id": "31c13723f6e79625",
+      "span_id": "span-2-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T12:32:01+00:00",
+      "service": "airflow-scheduler",
+      "operation": "dependency_call",
+      "duration_ms": 171,
+      "status": "OK",
+      "trace_id": "31c13723f6e79625",
+      "span_id": "span-2-1",
+      "parent_span_id": "span-2-0"
+    },
+    {
+      "timestamp": "2026-01-15T12:35:00+00:00",
+      "service": "revenue-etl",
+      "operation": "handle_request",
+      "duration_ms": 1547,
+      "status": "ERROR",
+      "trace_id": "c74e6ef4a8fbca8b",
+      "span_id": "span-3-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T12:35:01+00:00",
+      "service": "airflow-scheduler",
+      "operation": "dependency_call",
+      "duration_ms": 695,
+      "status": "OK",
+      "trace_id": "c74e6ef4a8fbca8b",
+      "span_id": "span-3-1",
+      "parent_span_id": "span-3-0"
+    },
+    {
+      "timestamp": "2026-01-15T12:38:00+00:00",
+      "service": "revenue-etl",
+      "operation": "handle_request",
+      "duration_ms": 1597,
+      "status": "ERROR",
+      "trace_id": "6809ae8a80486ca0",
+      "span_id": "span-4-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T12:38:01+00:00",
+      "service": "airflow-scheduler",
+      "operation": "dependency_call",
+      "duration_ms": 922,
+      "status": "ERROR",
+      "trace_id": "6809ae8a80486ca0",
+      "span_id": "span-4-1",
+      "parent_span_id": "span-4-0"
+    },
+    {
+      "timestamp": "2026-01-15T12:41:00+00:00",
+      "service": "revenue-etl",
+      "operation": "handle_request",
+      "duration_ms": 1193,
+      "status": "ERROR",
+      "trace_id": "77015003da7997c4",
+      "span_id": "span-5-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T12:41:01+00:00",
+      "service": "airflow-scheduler",
+      "operation": "dependency_call",
+      "duration_ms": 803,
+      "status": "ERROR",
+      "trace_id": "77015003da7997c4",
+      "span_id": "span-5-1",
+      "parent_span_id": "span-5-0"
+    }
+  ]
+}

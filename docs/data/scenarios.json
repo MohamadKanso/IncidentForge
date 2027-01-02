@@ -20,7 +20,7 @@
           "name": "consumer_lag_spike",
           "source": "metrics",
           "query": "sum(kafka_consumer_lag{group=\"payments-consumer\"})",
-          "expected": "Lag rises from 180 to more than 52000 offsets after 10:08 UTC.",
+          "expected": "Lag rises from 180 to more than 52000 offsets after minute eight.",
           "weight": 1.0
         },
         {
@@ -158,24 +158,24 @@
         "timestamp": "2026-01-15T10:58:00+00:00",
         "metric": "consumer_lag_spike",
         "service": "payments-consumer",
-        "value": 10.58,
-        "unit": "score",
+        "value": 180,
+        "unit": "offsets",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T10:58:00+00:00",
         "metric": "deserialize_errors",
         "service": "payments-consumer",
-        "value": 15.26,
-        "unit": "score",
+        "value": 0,
+        "unit": "errors/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T10:58:00+00:00",
         "metric": "stable_broker_cpu",
         "service": "payments-consumer",
-        "value": 22.43,
-        "unit": "score",
+        "value": 33,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -198,24 +198,24 @@
         "timestamp": "2026-01-15T11:00:00+00:00",
         "metric": "consumer_lag_spike",
         "service": "payments-consumer",
-        "value": 30.34,
-        "unit": "score",
+        "value": 1008,
+        "unit": "offsets",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:00:00+00:00",
         "metric": "deserialize_errors",
         "service": "payments-consumer",
-        "value": 51.86,
-        "unit": "score",
+        "value": 11,
+        "unit": "errors/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:00:00+00:00",
         "metric": "stable_broker_cpu",
         "service": "payments-consumer",
-        "value": 75.34,
-        "unit": "score",
+        "value": 30,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -238,24 +238,24 @@
         "timestamp": "2026-01-15T11:02:00+00:00",
         "metric": "consumer_lag_spike",
         "service": "payments-consumer",
-        "value": 34.21,
-        "unit": "score",
+        "value": 3492,
+        "unit": "offsets",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:02:00+00:00",
         "metric": "deserialize_errors",
         "service": "payments-consumer",
-        "value": 103.56,
-        "unit": "score",
+        "value": 22,
+        "unit": "errors/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:02:00+00:00",
         "metric": "stable_broker_cpu",
         "service": "payments-consumer",
-        "value": 107.06,
-        "unit": "score",
+        "value": 31,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -278,24 +278,24 @@
         "timestamp": "2026-01-15T11:04:00+00:00",
         "metric": "consumer_lag_spike",
         "service": "payments-consumer",
-        "value": 60.18,
-        "unit": "score",
+        "value": 7633,
+        "unit": "offsets",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:04:00+00:00",
         "metric": "deserialize_errors",
         "service": "payments-consumer",
-        "value": 138.78,
-        "unit": "score",
+        "value": 34,
+        "unit": "errors/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:04:00+00:00",
         "metric": "stable_broker_cpu",
         "service": "payments-consumer",
-        "value": 120.16,
-        "unit": "score",
+        "value": 30,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -318,24 +318,24 @@
         "timestamp": "2026-01-15T11:06:00+00:00",
         "metric": "consumer_lag_spike",
         "service": "payments-consumer",
-        "value": 92.17,
-        "unit": "score",
+        "value": 13430,
+        "unit": "offsets",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:06:00+00:00",
         "metric": "deserialize_errors",
         "service": "payments-consumer",
-        "value": 127.07,
-        "unit": "score",
+        "value": 45,
+        "unit": "errors/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:06:00+00:00",
         "metric": "stable_broker_cpu",
         "service": "payments-consumer",
-        "value": 237.21,
-        "unit": "score",
+        "value": 30,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -358,24 +358,24 @@
         "timestamp": "2026-01-15T11:08:00+00:00",
         "metric": "consumer_lag_spike",
         "service": "payments-consumer",
-        "value": 108.68,
-        "unit": "score",
+        "value": 20883,
+        "unit": "offsets",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:08:00+00:00",
         "metric": "deserialize_errors",
         "service": "payments-consumer",
-        "value": 211.44,
-        "unit": "score",
+        "value": 56,
+        "unit": "errors/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:08:00+00:00",
         "metric": "stable_broker_cpu",
         "service": "payments-consumer",
-        "value": 178.97,
-        "unit": "score",
+        "value": 40,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -398,24 +398,24 @@
         "timestamp": "2026-01-15T11:10:00+00:00",
         "metric": "consumer_lag_spike",
         "service": "payments-consumer",
-        "value": 126.87,
-        "unit": "score",
+        "value": 29992,
+        "unit": "offsets",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:10:00+00:00",
         "metric": "deserialize_errors",
         "service": "payments-consumer",
-        "value": 248.64,
-        "unit": "score",
+        "value": 68,
+        "unit": "errors/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:10:00+00:00",
         "metric": "stable_broker_cpu",
         "service": "payments-consumer",
-        "value": 282.67,
-        "unit": "score",
+        "value": 37,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -438,24 +438,24 @@
         "timestamp": "2026-01-15T11:12:00+00:00",
         "metric": "consumer_lag_spike",
         "service": "payments-consumer",
-        "value": 95.35,
-        "unit": "score",
+        "value": 40758,
+        "unit": "offsets",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:12:00+00:00",
         "metric": "deserialize_errors",
         "service": "payments-consumer",
-        "value": 288.29,
-        "unit": "score",
+        "value": 79,
+        "unit": "errors/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:12:00+00:00",
         "metric": "stable_broker_cpu",
         "service": "payments-consumer",
-        "value": 461.94,
-        "unit": "score",
+        "value": 39,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -478,24 +478,24 @@
         "timestamp": "2026-01-15T11:14:00+00:00",
         "metric": "consumer_lag_spike",
         "service": "payments-consumer",
-        "value": 154.51,
-        "unit": "score",
+        "value": 53180,
+        "unit": "offsets",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:14:00+00:00",
         "metric": "deserialize_errors",
         "service": "payments-consumer",
-        "value": 225.93,
-        "unit": "score",
+        "value": 90,
+        "unit": "errors/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:14:00+00:00",
         "metric": "stable_broker_cpu",
         "service": "payments-consumer",
-        "value": 396.59,
-        "unit": "score",
+        "value": 31,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -518,24 +518,24 @@
         "timestamp": "2026-01-15T11:16:00+00:00",
         "metric": "consumer_lag_spike",
         "service": "payments-consumer",
-        "value": 156.74,
-        "unit": "score",
+        "value": 53180,
+        "unit": "offsets",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:16:00+00:00",
         "metric": "deserialize_errors",
         "service": "payments-consumer",
-        "value": 313.66,
-        "unit": "score",
+        "value": 90,
+        "unit": "errors/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:16:00+00:00",
         "metric": "stable_broker_cpu",
         "service": "payments-consumer",
-        "value": 355.72,
-        "unit": "score",
+        "value": 33,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -558,24 +558,24 @@
         "timestamp": "2026-01-15T11:18:00+00:00",
         "metric": "consumer_lag_spike",
         "service": "payments-consumer",
-        "value": 124.1,
-        "unit": "score",
+        "value": 53180,
+        "unit": "offsets",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:18:00+00:00",
         "metric": "deserialize_errors",
         "service": "payments-consumer",
-        "value": 240.13,
-        "unit": "score",
+        "value": 90,
+        "unit": "errors/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:18:00+00:00",
         "metric": "stable_broker_cpu",
         "service": "payments-consumer",
-        "value": 532.67,
-        "unit": "score",
+        "value": 34,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -598,24 +598,24 @@
         "timestamp": "2026-01-15T11:20:00+00:00",
         "metric": "consumer_lag_spike",
         "service": "payments-consumer",
-        "value": 104.5,
-        "unit": "score",
+        "value": 53180,
+        "unit": "offsets",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:20:00+00:00",
         "metric": "deserialize_errors",
         "service": "payments-consumer",
-        "value": 345.56,
-        "unit": "score",
+        "value": 90,
+        "unit": "errors/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:20:00+00:00",
         "metric": "stable_broker_cpu",
         "service": "payments-consumer",
-        "value": 269.61,
-        "unit": "score",
+        "value": 37,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -638,24 +638,24 @@
         "timestamp": "2026-01-15T11:22:00+00:00",
         "metric": "consumer_lag_spike",
         "service": "payments-consumer",
-        "value": 104.04,
-        "unit": "score",
+        "value": 53180,
+        "unit": "offsets",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:22:00+00:00",
         "metric": "deserialize_errors",
         "service": "payments-consumer",
-        "value": 370.14,
-        "unit": "score",
+        "value": 90,
+        "unit": "errors/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:22:00+00:00",
         "metric": "stable_broker_cpu",
         "service": "payments-consumer",
-        "value": 324.71,
-        "unit": "score",
+        "value": 36,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -678,24 +678,24 @@
         "timestamp": "2026-01-15T11:24:00+00:00",
         "metric": "consumer_lag_spike",
         "service": "payments-consumer",
-        "value": 143.69,
-        "unit": "score",
+        "value": 53180,
+        "unit": "offsets",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:24:00+00:00",
         "metric": "deserialize_errors",
         "service": "payments-consumer",
-        "value": 280.25,
-        "unit": "score",
+        "value": 90,
+        "unit": "errors/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:24:00+00:00",
         "metric": "stable_broker_cpu",
         "service": "payments-consumer",
-        "value": 485.21,
-        "unit": "score",
+        "value": 33,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -718,24 +718,24 @@
         "timestamp": "2026-01-15T11:26:00+00:00",
         "metric": "consumer_lag_spike",
         "service": "payments-consumer",
-        "value": 101.99,
-        "unit": "score",
+        "value": 53180,
+        "unit": "offsets",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:26:00+00:00",
         "metric": "deserialize_errors",
         "service": "payments-consumer",
-        "value": 370.56,
-        "unit": "score",
+        "value": 90,
+        "unit": "errors/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:26:00+00:00",
         "metric": "stable_broker_cpu",
         "service": "payments-consumer",
-        "value": 398.46,
-        "unit": "score",
+        "value": 34,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -758,24 +758,24 @@
         "timestamp": "2026-01-15T11:28:00+00:00",
         "metric": "consumer_lag_spike",
         "service": "payments-consumer",
-        "value": 180.45,
-        "unit": "score",
+        "value": 53180,
+        "unit": "offsets",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:28:00+00:00",
         "metric": "deserialize_errors",
         "service": "payments-consumer",
-        "value": 329.19,
-        "unit": "score",
+        "value": 90,
+        "unit": "errors/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:28:00+00:00",
         "metric": "stable_broker_cpu",
         "service": "payments-consumer",
-        "value": 268.74,
-        "unit": "score",
+        "value": 34,
+        "unit": "percent",
         "signal": "expected_evidence"
       }
     ],
@@ -839,7 +839,7 @@
         "timestamp": "2026-01-15T11:06:00+00:00",
         "level": "ERROR",
         "service": "payments-consumer",
-        "message": "consumer_lag_spike: Lag rises from 180 to more than 52000 offsets after 10:08 UTC.",
+        "message": "consumer_lag_spike: Lag rises from 180 to more than 52000 offsets after minute eight.",
         "query_hint": "sum(kafka_consumer_lag{group=\"payments-consumer\"})",
         "source": "metrics"
       },
@@ -1064,7 +1064,7 @@
         "consumer_lag_spike",
         "deserialize_errors",
         "stable_broker_cpu",
-        "Lag rises from 180 to more than 52000 offsets after 10:08 UTC.",
+        "Lag rises from 180 to more than 52000 offsets after minute eight.",
         "Decode errors repeat for checkout.payment_authorized.v7.",
         "Broker CPU remains below 42 percent, reducing broker saturation likelihood."
       ],
@@ -1087,7 +1087,7 @@
           "name": "consumer_lag_spike",
           "source": "metrics",
           "query": "sum(kafka_consumer_lag{group=\"payments-consumer\"})",
-          "expected": "Lag rises from 180 to more than 52000 offsets after 10:08 UTC.",
+          "expected": "Lag rises from 180 to more than 52000 offsets after minute eight.",
           "weight": 1.0
         },
         {
@@ -1127,7 +1127,7 @@
       ]
     },
     "examples": {
-      "strong": "The root cause is A backward-incompatible schema change introduced a poison message that repeatedly fails deserialization and stalls the payments consumer group. The affected service is payments-consumer. Evidence: consumer_lag_spike \u2014 Lag rises from 180 to more than 52000 offsets after 10:08 UTC. Also, deserialize_errors \u2014 Decode errors repeat for checkout.payment_authorized.v7. Finally, stable_broker_cpu \u2014 Broker CPU remains below 42 percent, reducing broker saturation likelihood. Remediation: skip poison message, rollback schema, and add dead letter queue.",
+      "strong": "The root cause is A backward-incompatible schema change introduced a poison message that repeatedly fails deserialization and stalls the payments consumer group. The affected service is payments-consumer. Evidence: consumer_lag_spike \u2014 Lag rises from 180 to more than 52000 offsets after minute eight. Also, deserialize_errors \u2014 Decode errors repeat for checkout.payment_authorized.v7. Finally, stable_broker_cpu \u2014 Broker CPU remains below 42 percent, reducing broker saturation likelihood. Remediation: skip poison message, rollback schema, and add dead letter queue.",
       "fooled": "The likely cause is checkout-api deploy and broker outage. The clue was: A checkout-api deploy completed four minutes before the page fired. We should roll back the most recent unrelated change and keep monitoring."
     }
   },
@@ -1201,7 +1201,7 @@
         {
           "minute": 0,
           "service": "orders-api",
-          "event": "inventory retries increase",
+          "event": "inventory retries increase without pool releases",
           "evidence": "retry_timeout_logs"
         },
         {
@@ -1290,24 +1290,24 @@
         "timestamp": "2026-01-15T11:58:00+00:00",
         "metric": "pgbouncer_waiting_clients",
         "service": "orders-api",
-        "value": 10.56,
-        "unit": "score",
+        "value": 0,
+        "unit": "clients",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:58:00+00:00",
         "metric": "retry_timeout_logs",
         "service": "orders-api",
-        "value": 15.02,
-        "unit": "score",
+        "value": 0,
+        "unit": "retries/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:58:00+00:00",
         "metric": "db_cpu_normal",
         "service": "orders-api",
-        "value": 21.39,
-        "unit": "score",
+        "value": 36,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -1330,24 +1330,24 @@
         "timestamp": "2026-01-15T12:00:00+00:00",
         "metric": "pgbouncer_waiting_clients",
         "service": "orders-api",
-        "value": 31.56,
-        "unit": "score",
+        "value": 18,
+        "unit": "clients",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:00:00+00:00",
         "metric": "retry_timeout_logs",
         "service": "orders-api",
-        "value": 57.37,
-        "unit": "score",
+        "value": 15,
+        "unit": "retries/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:00:00+00:00",
         "metric": "db_cpu_normal",
         "service": "orders-api",
-        "value": 68.51,
-        "unit": "score",
+        "value": 42,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -1370,24 +1370,24 @@
         "timestamp": "2026-01-15T12:02:00+00:00",
         "metric": "pgbouncer_waiting_clients",
         "service": "orders-api",
-        "value": 43.97,
-        "unit": "score",
+        "value": 36,
+        "unit": "clients",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:02:00+00:00",
         "metric": "retry_timeout_logs",
         "service": "orders-api",
-        "value": 70.15,
-        "unit": "score",
+        "value": 30,
+        "unit": "retries/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:02:00+00:00",
         "metric": "db_cpu_normal",
         "service": "orders-api",
-        "value": 93.52,
-        "unit": "score",
+        "value": 36,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -1410,24 +1410,24 @@
         "timestamp": "2026-01-15T12:04:00+00:00",
         "metric": "pgbouncer_waiting_clients",
         "service": "orders-api",
-        "value": 45.32,
-        "unit": "score",
+        "value": 55,
+        "unit": "clients",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:04:00+00:00",
         "metric": "retry_timeout_logs",
         "service": "orders-api",
-        "value": 114.12,
-        "unit": "score",
+        "value": 45,
+        "unit": "retries/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:04:00+00:00",
         "metric": "db_cpu_normal",
         "service": "orders-api",
-        "value": 127.38,
-        "unit": "score",
+        "value": 45,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -1450,24 +1450,24 @@
         "timestamp": "2026-01-15T12:06:00+00:00",
         "metric": "pgbouncer_waiting_clients",
         "service": "orders-api",
-        "value": 98.38,
-        "unit": "score",
+        "value": 73,
+        "unit": "clients",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:06:00+00:00",
         "metric": "retry_timeout_logs",
         "service": "orders-api",
-        "value": 108.32,
-        "unit": "score",
+        "value": 60,
+        "unit": "retries/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:06:00+00:00",
         "metric": "db_cpu_normal",
         "service": "orders-api",
-        "value": 180.19,
-        "unit": "score",
+        "value": 48,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -1490,24 +1490,24 @@
         "timestamp": "2026-01-15T12:08:00+00:00",
         "metric": "pgbouncer_waiting_clients",
         "service": "orders-api",
-        "value": 77.75,
-        "unit": "score",
+        "value": 91,
+        "unit": "clients",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:08:00+00:00",
         "metric": "retry_timeout_logs",
         "service": "orders-api",
-        "value": 117.64,
-        "unit": "score",
+        "value": 75,
+        "unit": "retries/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:08:00+00:00",
         "metric": "db_cpu_normal",
         "service": "orders-api",
-        "value": 185.81,
-        "unit": "score",
+        "value": 45,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -1530,24 +1530,24 @@
         "timestamp": "2026-01-15T12:10:00+00:00",
         "metric": "pgbouncer_waiting_clients",
         "service": "orders-api",
-        "value": 72.96,
-        "unit": "score",
+        "value": 110,
+        "unit": "clients",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:10:00+00:00",
         "metric": "retry_timeout_logs",
         "service": "orders-api",
-        "value": 278.72,
-        "unit": "score",
+        "value": 90,
+        "unit": "retries/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:10:00+00:00",
         "metric": "db_cpu_normal",
         "service": "orders-api",
-        "value": 234.39,
-        "unit": "score",
+        "value": 48,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -1570,24 +1570,24 @@
         "timestamp": "2026-01-15T12:12:00+00:00",
         "metric": "pgbouncer_waiting_clients",
         "service": "orders-api",
-        "value": 145.34,
-        "unit": "score",
+        "value": 128,
+        "unit": "clients",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:12:00+00:00",
         "metric": "retry_timeout_logs",
         "service": "orders-api",
-        "value": 199.74,
-        "unit": "score",
+        "value": 105,
+        "unit": "retries/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:12:00+00:00",
         "metric": "db_cpu_normal",
         "service": "orders-api",
-        "value": 256.65,
-        "unit": "score",
+        "value": 36,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -1610,24 +1610,24 @@
         "timestamp": "2026-01-15T12:14:00+00:00",
         "metric": "pgbouncer_waiting_clients",
         "service": "orders-api",
-        "value": 101.72,
-        "unit": "score",
+        "value": 146,
+        "unit": "clients",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:14:00+00:00",
         "metric": "retry_timeout_logs",
         "service": "orders-api",
-        "value": 313.76,
-        "unit": "score",
+        "value": 120,
+        "unit": "retries/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:14:00+00:00",
         "metric": "db_cpu_normal",
         "service": "orders-api",
-        "value": 419.21,
-        "unit": "score",
+        "value": 39,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -1650,24 +1650,24 @@
         "timestamp": "2026-01-15T12:16:00+00:00",
         "metric": "pgbouncer_waiting_clients",
         "service": "orders-api",
-        "value": 103.1,
-        "unit": "score",
+        "value": 146,
+        "unit": "clients",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:16:00+00:00",
         "metric": "retry_timeout_logs",
         "service": "orders-api",
-        "value": 211.52,
-        "unit": "score",
+        "value": 120,
+        "unit": "retries/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:16:00+00:00",
         "metric": "db_cpu_normal",
         "service": "orders-api",
-        "value": 493.16,
-        "unit": "score",
+        "value": 39,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -1690,24 +1690,24 @@
         "timestamp": "2026-01-15T12:18:00+00:00",
         "metric": "pgbouncer_waiting_clients",
         "service": "orders-api",
-        "value": 163.05,
-        "unit": "score",
+        "value": 146,
+        "unit": "clients",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:18:00+00:00",
         "metric": "retry_timeout_logs",
         "service": "orders-api",
-        "value": 215.24,
-        "unit": "score",
+        "value": 120,
+        "unit": "retries/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:18:00+00:00",
         "metric": "db_cpu_normal",
         "service": "orders-api",
-        "value": 544.98,
-        "unit": "score",
+        "value": 36,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -1730,24 +1730,24 @@
         "timestamp": "2026-01-15T12:20:00+00:00",
         "metric": "pgbouncer_waiting_clients",
         "service": "orders-api",
-        "value": 181.21,
-        "unit": "score",
+        "value": 146,
+        "unit": "clients",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:20:00+00:00",
         "metric": "retry_timeout_logs",
         "service": "orders-api",
-        "value": 235.49,
-        "unit": "score",
+        "value": 120,
+        "unit": "retries/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:20:00+00:00",
         "metric": "db_cpu_normal",
         "service": "orders-api",
-        "value": 452.13,
-        "unit": "score",
+        "value": 36,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -1770,24 +1770,24 @@
         "timestamp": "2026-01-15T12:22:00+00:00",
         "metric": "pgbouncer_waiting_clients",
         "service": "orders-api",
-        "value": 157.77,
-        "unit": "score",
+        "value": 146,
+        "unit": "clients",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:22:00+00:00",
         "metric": "retry_timeout_logs",
         "service": "orders-api",
-        "value": 375.06,
-        "unit": "score",
+        "value": 120,
+        "unit": "retries/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:22:00+00:00",
         "metric": "db_cpu_normal",
         "service": "orders-api",
-        "value": 392.33,
-        "unit": "score",
+        "value": 48,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -1810,24 +1810,24 @@
         "timestamp": "2026-01-15T12:24:00+00:00",
         "metric": "pgbouncer_waiting_clients",
         "service": "orders-api",
-        "value": 147.63,
-        "unit": "score",
+        "value": 146,
+        "unit": "clients",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:24:00+00:00",
         "metric": "retry_timeout_logs",
         "service": "orders-api",
-        "value": 227.96,
-        "unit": "score",
+        "value": 120,
+        "unit": "retries/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:24:00+00:00",
         "metric": "db_cpu_normal",
         "service": "orders-api",
-        "value": 481.24,
-        "unit": "score",
+        "value": 45,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -1850,24 +1850,24 @@
         "timestamp": "2026-01-15T12:26:00+00:00",
         "metric": "pgbouncer_waiting_clients",
         "service": "orders-api",
-        "value": 132.0,
-        "unit": "score",
+        "value": 146,
+        "unit": "clients",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:26:00+00:00",
         "metric": "retry_timeout_logs",
         "service": "orders-api",
-        "value": 203.64,
-        "unit": "score",
+        "value": 120,
+        "unit": "retries/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:26:00+00:00",
         "metric": "db_cpu_normal",
         "service": "orders-api",
-        "value": 428.81,
-        "unit": "score",
+        "value": 48,
+        "unit": "percent",
         "signal": "expected_evidence"
       },
       {
@@ -1890,24 +1890,24 @@
         "timestamp": "2026-01-15T12:28:00+00:00",
         "metric": "pgbouncer_waiting_clients",
         "service": "orders-api",
-        "value": 170.85,
-        "unit": "score",
+        "value": 146,
+        "unit": "clients",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:28:00+00:00",
         "metric": "retry_timeout_logs",
         "service": "orders-api",
-        "value": 309.35,
-        "unit": "score",
+        "value": 120,
+        "unit": "retries/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:28:00+00:00",
         "metric": "db_cpu_normal",
         "service": "orders-api",
-        "value": 270.14,
-        "unit": "score",
+        "value": 51,
+        "unit": "percent",
         "signal": "expected_evidence"
       }
     ],
@@ -1916,7 +1916,7 @@
         "timestamp": "2026-01-15T11:58:00+00:00",
         "level": "WARN",
         "service": "orders-api",
-        "message": "inventory retries increase",
+        "message": "inventory retries increase without pool releases",
         "evidence": "retry_timeout_logs",
         "trace_id": "0121f3d0f4c32f74"
       },
@@ -2333,7 +2333,7 @@
         {
           "minute": 0,
           "service": "gitlab",
-          "event": "DAG config deployed",
+          "event": "DAG deployed with catchup=True and start_date=2025-01-01",
           "evidence": "catchup=True"
         },
         {
@@ -2422,24 +2422,24 @@
         "timestamp": "2026-01-15T12:26:00+00:00",
         "metric": "queued_dag_runs",
         "service": "revenue-etl",
-        "value": 10.04,
-        "unit": "score",
+        "value": 2,
+        "unit": "runs",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:26:00+00:00",
         "metric": "catchup_config",
         "service": "revenue-etl",
-        "value": 17.44,
-        "unit": "score",
+        "value": 1,
+        "unit": "enabled",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:26:00+00:00",
         "metric": "worker_capacity_ok",
         "service": "revenue-etl",
-        "value": 21.96,
-        "unit": "score",
+        "value": 65,
+        "unit": "percent used",
         "signal": "expected_evidence"
       },
       {
@@ -2462,24 +2462,24 @@
         "timestamp": "2026-01-15T12:28:00+00:00",
         "metric": "queued_dag_runs",
         "service": "revenue-etl",
-        "value": 28.73,
-        "unit": "score",
+        "value": 42,
+        "unit": "runs",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:28:00+00:00",
         "metric": "catchup_config",
         "service": "revenue-etl",
-        "value": 45.61,
-        "unit": "score",
+        "value": 1,
+        "unit": "enabled",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:28:00+00:00",
         "metric": "worker_capacity_ok",
         "service": "revenue-etl",
-        "value": 88.61,
-        "unit": "score",
+        "value": 45,
+        "unit": "percent used",
         "signal": "expected_evidence"
       },
       {
@@ -2502,24 +2502,24 @@
         "timestamp": "2026-01-15T12:30:00+00:00",
         "metric": "queued_dag_runs",
         "service": "revenue-etl",
-        "value": 36.06,
-        "unit": "score",
+        "value": 81,
+        "unit": "runs",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:30:00+00:00",
         "metric": "catchup_config",
         "service": "revenue-etl",
-        "value": 80.26,
-        "unit": "score",
+        "value": 1,
+        "unit": "enabled",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:30:00+00:00",
         "metric": "worker_capacity_ok",
         "service": "revenue-etl",
-        "value": 145.29,
-        "unit": "score",
+        "value": 68,
+        "unit": "percent used",
         "signal": "expected_evidence"
       },
       {
@@ -2542,24 +2542,24 @@
         "timestamp": "2026-01-15T12:32:00+00:00",
         "metric": "queued_dag_runs",
         "service": "revenue-etl",
-        "value": 72.59,
-        "unit": "score",
+        "value": 120,
+        "unit": "runs",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:32:00+00:00",
         "metric": "catchup_config",
         "service": "revenue-etl",
-        "value": 120.8,
-        "unit": "score",
+        "value": 1,
+        "unit": "enabled",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:32:00+00:00",
         "metric": "worker_capacity_ok",
         "service": "revenue-etl",
-        "value": 146.66,
-        "unit": "score",
+        "value": 50,
+        "unit": "percent used",
         "signal": "expected_evidence"
       },
       {
@@ -2582,24 +2582,24 @@
         "timestamp": "2026-01-15T12:34:00+00:00",
         "metric": "queued_dag_runs",
         "service": "revenue-etl",
-        "value": 87.01,
-        "unit": "score",
+        "value": 160,
+        "unit": "runs",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:34:00+00:00",
         "metric": "catchup_config",
         "service": "revenue-etl",
-        "value": 112.58,
-        "unit": "score",
+        "value": 1,
+        "unit": "enabled",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:34:00+00:00",
         "metric": "worker_capacity_ok",
         "service": "revenue-etl",
-        "value": 198.61,
-        "unit": "score",
+        "value": 49,
+        "unit": "percent used",
         "signal": "expected_evidence"
       },
       {
@@ -2622,24 +2622,24 @@
         "timestamp": "2026-01-15T12:36:00+00:00",
         "metric": "queued_dag_runs",
         "service": "revenue-etl",
-        "value": 87.0,
-        "unit": "score",
+        "value": 200,
+        "unit": "runs",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:36:00+00:00",
         "metric": "catchup_config",
         "service": "revenue-etl",
-        "value": 187.56,
-        "unit": "score",
+        "value": 1,
+        "unit": "enabled",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:36:00+00:00",
         "metric": "worker_capacity_ok",
         "service": "revenue-etl",
-        "value": 186.96,
-        "unit": "score",
+        "value": 59,
+        "unit": "percent used",
         "signal": "expected_evidence"
       },
       {
@@ -2662,24 +2662,24 @@
         "timestamp": "2026-01-15T12:38:00+00:00",
         "metric": "queued_dag_runs",
         "service": "revenue-etl",
-        "value": 87.53,
-        "unit": "score",
+        "value": 239,
+        "unit": "runs",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:38:00+00:00",
         "metric": "catchup_config",
         "service": "revenue-etl",
-        "value": 213.72,
-        "unit": "score",
+        "value": 1,
+        "unit": "enabled",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:38:00+00:00",
         "metric": "worker_capacity_ok",
         "service": "revenue-etl",
-        "value": 210.49,
-        "unit": "score",
+        "value": 47,
+        "unit": "percent used",
         "signal": "expected_evidence"
       },
       {
@@ -2702,24 +2702,24 @@
         "timestamp": "2026-01-15T12:40:00+00:00",
         "metric": "queued_dag_runs",
         "service": "revenue-etl",
-        "value": 89.48,
-        "unit": "score",
+        "value": 278,
+        "unit": "runs",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:40:00+00:00",
         "metric": "catchup_config",
         "service": "revenue-etl",
-        "value": 172.95,
-        "unit": "score",
+        "value": 1,
+        "unit": "enabled",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:40:00+00:00",
         "metric": "worker_capacity_ok",
         "service": "revenue-etl",
-        "value": 421.84,
-        "unit": "score",
+        "value": 51,
+        "unit": "percent used",
         "signal": "expected_evidence"
       },
       {
@@ -2742,24 +2742,24 @@
         "timestamp": "2026-01-15T12:42:00+00:00",
         "metric": "queued_dag_runs",
         "service": "revenue-etl",
-        "value": 106.89,
-        "unit": "score",
+        "value": 318,
+        "unit": "runs",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:42:00+00:00",
         "metric": "catchup_config",
         "service": "revenue-etl",
-        "value": 371.29,
-        "unit": "score",
+        "value": 1,
+        "unit": "enabled",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:42:00+00:00",
         "metric": "worker_capacity_ok",
         "service": "revenue-etl",
-        "value": 325.95,
-        "unit": "score",
+        "value": 48,
+        "unit": "percent used",
         "signal": "expected_evidence"
       },
       {
@@ -2782,24 +2782,24 @@
         "timestamp": "2026-01-15T12:44:00+00:00",
         "metric": "queued_dag_runs",
         "service": "revenue-etl",
-        "value": 147.91,
-        "unit": "score",
+        "value": 318,
+        "unit": "runs",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:44:00+00:00",
         "metric": "catchup_config",
         "service": "revenue-etl",
-        "value": 289.74,
-        "unit": "score",
+        "value": 1,
+        "unit": "enabled",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:44:00+00:00",
         "metric": "worker_capacity_ok",
         "service": "revenue-etl",
-        "value": 365.43,
-        "unit": "score",
+        "value": 65,
+        "unit": "percent used",
         "signal": "expected_evidence"
       },
       {
@@ -2822,24 +2822,24 @@
         "timestamp": "2026-01-15T12:46:00+00:00",
         "metric": "queued_dag_runs",
         "service": "revenue-etl",
-        "value": 105.8,
-        "unit": "score",
+        "value": 318,
+        "unit": "runs",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:46:00+00:00",
         "metric": "catchup_config",
         "service": "revenue-etl",
-        "value": 251.49,
-        "unit": "score",
+        "value": 1,
+        "unit": "enabled",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:46:00+00:00",
         "metric": "worker_capacity_ok",
         "service": "revenue-etl",
-        "value": 511.83,
-        "unit": "score",
+        "value": 59,
+        "unit": "percent used",
         "signal": "expected_evidence"
       },
       {
@@ -2862,24 +2862,24 @@
         "timestamp": "2026-01-15T12:48:00+00:00",
         "metric": "queued_dag_runs",
         "service": "revenue-etl",
-        "value": 153.32,
-        "unit": "score",
+        "value": 318,
+        "unit": "runs",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:48:00+00:00",
         "metric": "catchup_config",
         "service": "revenue-etl",
-        "value": 258.3,
-        "unit": "score",
+        "value": 1,
+        "unit": "enabled",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:48:00+00:00",
         "metric": "worker_capacity_ok",
         "service": "revenue-etl",
-        "value": 261.63,
-        "unit": "score",
+        "value": 60,
+        "unit": "percent used",
         "signal": "expected_evidence"
       },
       {
@@ -2902,24 +2902,24 @@
         "timestamp": "2026-01-15T12:50:00+00:00",
         "metric": "queued_dag_runs",
         "service": "revenue-etl",
-        "value": 130.73,
-        "unit": "score",
+        "value": 318,
+        "unit": "runs",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:50:00+00:00",
         "metric": "catchup_config",
         "service": "revenue-etl",
-        "value": 242.34,
-        "unit": "score",
+        "value": 1,
+        "unit": "enabled",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:50:00+00:00",
         "metric": "worker_capacity_ok",
         "service": "revenue-etl",
-        "value": 482.47,
-        "unit": "score",
+        "value": 57,
+        "unit": "percent used",
         "signal": "expected_evidence"
       },
       {
@@ -2942,24 +2942,24 @@
         "timestamp": "2026-01-15T12:52:00+00:00",
         "metric": "queued_dag_runs",
         "service": "revenue-etl",
-        "value": 178.68,
-        "unit": "score",
+        "value": 318,
+        "unit": "runs",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:52:00+00:00",
         "metric": "catchup_config",
         "service": "revenue-etl",
-        "value": 364.58,
-        "unit": "score",
+        "value": 1,
+        "unit": "enabled",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:52:00+00:00",
         "metric": "worker_capacity_ok",
         "service": "revenue-etl",
-        "value": 363.56,
-        "unit": "score",
+        "value": 62,
+        "unit": "percent used",
         "signal": "expected_evidence"
       },
       {
@@ -2982,24 +2982,24 @@
         "timestamp": "2026-01-15T12:54:00+00:00",
         "metric": "queued_dag_runs",
         "service": "revenue-etl",
-        "value": 112.47,
-        "unit": "score",
+        "value": 318,
+        "unit": "runs",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:54:00+00:00",
         "metric": "catchup_config",
         "service": "revenue-etl",
-        "value": 295.69,
-        "unit": "score",
+        "value": 1,
+        "unit": "enabled",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:54:00+00:00",
         "metric": "worker_capacity_ok",
         "service": "revenue-etl",
-        "value": 312.26,
-        "unit": "score",
+        "value": 61,
+        "unit": "percent used",
         "signal": "expected_evidence"
       },
       {
@@ -3022,24 +3022,24 @@
         "timestamp": "2026-01-15T12:56:00+00:00",
         "metric": "queued_dag_runs",
         "service": "revenue-etl",
-        "value": 140.47,
-        "unit": "score",
+        "value": 318,
+        "unit": "runs",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:56:00+00:00",
         "metric": "catchup_config",
         "service": "revenue-etl",
-        "value": 218.68,
-        "unit": "score",
+        "value": 1,
+        "unit": "enabled",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:56:00+00:00",
         "metric": "worker_capacity_ok",
         "service": "revenue-etl",
-        "value": 298.91,
-        "unit": "score",
+        "value": 46,
+        "unit": "percent used",
         "signal": "expected_evidence"
       }
     ],
@@ -3048,7 +3048,7 @@
         "timestamp": "2026-01-15T12:26:00+00:00",
         "level": "WARN",
         "service": "gitlab",
-        "message": "DAG config deployed",
+        "message": "DAG deployed with catchup=True and start_date=2025-01-01",
         "evidence": "catchup=True",
         "trace_id": "aadef443f276e554"
       },
@@ -3554,24 +3554,24 @@
         "timestamp": "2026-01-15T11:55:00+00:00",
         "metric": "fragmentation_ratio",
         "service": "session-cache",
-        "value": 11.4,
-        "unit": "score",
+        "value": 1.2,
+        "unit": "ratio",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:55:00+00:00",
         "metric": "evicted_keys",
         "service": "session-cache",
-        "value": 17.57,
-        "unit": "score",
+        "value": 0,
+        "unit": "keys/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:55:00+00:00",
         "metric": "large_key_logs",
         "service": "session-cache",
-        "value": 20.55,
-        "unit": "score",
+        "value": 108,
+        "unit": "KB",
         "signal": "expected_evidence"
       },
       {
@@ -3594,24 +3594,24 @@
         "timestamp": "2026-01-15T11:57:00+00:00",
         "metric": "fragmentation_ratio",
         "service": "session-cache",
-        "value": 32.13,
-        "unit": "score",
+        "value": 1.47,
+        "unit": "ratio",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:57:00+00:00",
         "metric": "evicted_keys",
         "service": "session-cache",
-        "value": 39.34,
-        "unit": "score",
+        "value": 98,
+        "unit": "keys/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:57:00+00:00",
         "metric": "large_key_logs",
         "service": "session-cache",
-        "value": 57.02,
-        "unit": "score",
+        "value": 115,
+        "unit": "KB",
         "signal": "expected_evidence"
       },
       {
@@ -3634,24 +3634,24 @@
         "timestamp": "2026-01-15T11:59:00+00:00",
         "metric": "fragmentation_ratio",
         "service": "session-cache",
-        "value": 50.38,
-        "unit": "score",
+        "value": 1.73,
+        "unit": "ratio",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:59:00+00:00",
         "metric": "evicted_keys",
         "service": "session-cache",
-        "value": 82.89,
-        "unit": "score",
+        "value": 195,
+        "unit": "keys/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T11:59:00+00:00",
         "metric": "large_key_logs",
         "service": "session-cache",
-        "value": 144.47,
-        "unit": "score",
+        "value": 110,
+        "unit": "KB",
         "signal": "expected_evidence"
       },
       {
@@ -3674,24 +3674,24 @@
         "timestamp": "2026-01-15T12:01:00+00:00",
         "metric": "fragmentation_ratio",
         "service": "session-cache",
-        "value": 42.87,
-        "unit": "score",
+        "value": 2.0,
+        "unit": "ratio",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:01:00+00:00",
         "metric": "evicted_keys",
         "service": "session-cache",
-        "value": 81.18,
-        "unit": "score",
+        "value": 292,
+        "unit": "keys/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:01:00+00:00",
         "metric": "large_key_logs",
         "service": "session-cache",
-        "value": 139.64,
-        "unit": "score",
+        "value": 108,
+        "unit": "KB",
         "signal": "expected_evidence"
       },
       {
@@ -3714,24 +3714,24 @@
         "timestamp": "2026-01-15T12:03:00+00:00",
         "metric": "fragmentation_ratio",
         "service": "session-cache",
-        "value": 80.48,
-        "unit": "score",
+        "value": 2.27,
+        "unit": "ratio",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:03:00+00:00",
         "metric": "evicted_keys",
         "service": "session-cache",
-        "value": 172.53,
-        "unit": "score",
+        "value": 390,
+        "unit": "keys/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:03:00+00:00",
         "metric": "large_key_logs",
         "service": "session-cache",
-        "value": 239.7,
-        "unit": "score",
+        "value": 109,
+        "unit": "KB",
         "signal": "expected_evidence"
       },
       {
@@ -3754,24 +3754,24 @@
         "timestamp": "2026-01-15T12:05:00+00:00",
         "metric": "fragmentation_ratio",
         "service": "session-cache",
-        "value": 112.75,
-        "unit": "score",
+        "value": 2.53,
+        "unit": "ratio",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:05:00+00:00",
         "metric": "evicted_keys",
         "service": "session-cache",
-        "value": 219.58,
-        "unit": "score",
+        "value": 488,
+        "unit": "keys/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:05:00+00:00",
         "metric": "large_key_logs",
         "service": "session-cache",
-        "value": 304.24,
-        "unit": "score",
+        "value": 96,
+        "unit": "KB",
         "signal": "expected_evidence"
       },
       {
@@ -3794,24 +3794,24 @@
         "timestamp": "2026-01-15T12:07:00+00:00",
         "metric": "fragmentation_ratio",
         "service": "session-cache",
-        "value": 94.95,
-        "unit": "score",
+        "value": 2.8,
+        "unit": "ratio",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:07:00+00:00",
         "metric": "evicted_keys",
         "service": "session-cache",
-        "value": 180.04,
-        "unit": "score",
+        "value": 585,
+        "unit": "keys/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:07:00+00:00",
         "metric": "large_key_logs",
         "service": "session-cache",
-        "value": 206.96,
-        "unit": "score",
+        "value": 120,
+        "unit": "KB",
         "signal": "expected_evidence"
       },
       {
@@ -3834,24 +3834,24 @@
         "timestamp": "2026-01-15T12:09:00+00:00",
         "metric": "fragmentation_ratio",
         "service": "session-cache",
-        "value": 93.91,
-        "unit": "score",
+        "value": 2.8,
+        "unit": "ratio",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:09:00+00:00",
         "metric": "evicted_keys",
         "service": "session-cache",
-        "value": 240.95,
-        "unit": "score",
+        "value": 682,
+        "unit": "keys/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:09:00+00:00",
         "metric": "large_key_logs",
         "service": "session-cache",
-        "value": 237.79,
-        "unit": "score",
+        "value": 117,
+        "unit": "KB",
         "signal": "expected_evidence"
       },
       {
@@ -3874,24 +3874,24 @@
         "timestamp": "2026-01-15T12:11:00+00:00",
         "metric": "fragmentation_ratio",
         "service": "session-cache",
-        "value": 97.41,
-        "unit": "score",
+        "value": 2.8,
+        "unit": "ratio",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:11:00+00:00",
         "metric": "evicted_keys",
         "service": "session-cache",
-        "value": 356.19,
-        "unit": "score",
+        "value": 780,
+        "unit": "keys/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:11:00+00:00",
         "metric": "large_key_logs",
         "service": "session-cache",
-        "value": 288.7,
-        "unit": "score",
+        "value": 113,
+        "unit": "KB",
         "signal": "expected_evidence"
       },
       {
@@ -3914,24 +3914,24 @@
         "timestamp": "2026-01-15T12:13:00+00:00",
         "metric": "fragmentation_ratio",
         "service": "session-cache",
-        "value": 125.01,
-        "unit": "score",
+        "value": 2.8,
+        "unit": "ratio",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:13:00+00:00",
         "metric": "evicted_keys",
         "service": "session-cache",
-        "value": 254.0,
-        "unit": "score",
+        "value": 780,
+        "unit": "keys/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:13:00+00:00",
         "metric": "large_key_logs",
         "service": "session-cache",
-        "value": 418.27,
-        "unit": "score",
+        "value": 117,
+        "unit": "KB",
         "signal": "expected_evidence"
       },
       {
@@ -3954,24 +3954,24 @@
         "timestamp": "2026-01-15T12:15:00+00:00",
         "metric": "fragmentation_ratio",
         "service": "session-cache",
-        "value": 180.3,
-        "unit": "score",
+        "value": 2.8,
+        "unit": "ratio",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:15:00+00:00",
         "metric": "evicted_keys",
         "service": "session-cache",
-        "value": 190.39,
-        "unit": "score",
+        "value": 780,
+        "unit": "keys/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:15:00+00:00",
         "metric": "large_key_logs",
         "service": "session-cache",
-        "value": 446.53,
-        "unit": "score",
+        "value": 97,
+        "unit": "KB",
         "signal": "expected_evidence"
       },
       {
@@ -3994,24 +3994,24 @@
         "timestamp": "2026-01-15T12:17:00+00:00",
         "metric": "fragmentation_ratio",
         "service": "session-cache",
-        "value": 155.57,
-        "unit": "score",
+        "value": 2.8,
+        "unit": "ratio",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:17:00+00:00",
         "metric": "evicted_keys",
         "service": "session-cache",
-        "value": 363.31,
-        "unit": "score",
+        "value": 780,
+        "unit": "keys/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:17:00+00:00",
         "metric": "large_key_logs",
         "service": "session-cache",
-        "value": 420.93,
-        "unit": "score",
+        "value": 120,
+        "unit": "KB",
         "signal": "expected_evidence"
       },
       {
@@ -4034,24 +4034,24 @@
         "timestamp": "2026-01-15T12:19:00+00:00",
         "metric": "fragmentation_ratio",
         "service": "session-cache",
-        "value": 117.0,
-        "unit": "score",
+        "value": 2.8,
+        "unit": "ratio",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:19:00+00:00",
         "metric": "evicted_keys",
         "service": "session-cache",
-        "value": 325.91,
-        "unit": "score",
+        "value": 780,
+        "unit": "keys/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:19:00+00:00",
         "metric": "large_key_logs",
         "service": "session-cache",
-        "value": 266.63,
-        "unit": "score",
+        "value": 117,
+        "unit": "KB",
         "signal": "expected_evidence"
       },
       {
@@ -4074,24 +4074,24 @@
         "timestamp": "2026-01-15T12:21:00+00:00",
         "metric": "fragmentation_ratio",
         "service": "session-cache",
-        "value": 168.93,
-        "unit": "score",
+        "value": 2.8,
+        "unit": "ratio",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:21:00+00:00",
         "metric": "evicted_keys",
         "service": "session-cache",
-        "value": 199.13,
-        "unit": "score",
+        "value": 780,
+        "unit": "keys/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:21:00+00:00",
         "metric": "large_key_logs",
         "service": "session-cache",
-        "value": 314.64,
-        "unit": "score",
+        "value": 115,
+        "unit": "KB",
         "signal": "expected_evidence"
       },
       {
@@ -4114,24 +4114,24 @@
         "timestamp": "2026-01-15T12:23:00+00:00",
         "metric": "fragmentation_ratio",
         "service": "session-cache",
-        "value": 168.99,
-        "unit": "score",
+        "value": 2.8,
+        "unit": "ratio",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:23:00+00:00",
         "metric": "evicted_keys",
         "service": "session-cache",
-        "value": 250.16,
-        "unit": "score",
+        "value": 780,
+        "unit": "keys/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:23:00+00:00",
         "metric": "large_key_logs",
         "service": "session-cache",
-        "value": 287.27,
-        "unit": "score",
+        "value": 113,
+        "unit": "KB",
         "signal": "expected_evidence"
       },
       {
@@ -4154,24 +4154,24 @@
         "timestamp": "2026-01-15T12:25:00+00:00",
         "metric": "fragmentation_ratio",
         "service": "session-cache",
-        "value": 92.8,
-        "unit": "score",
+        "value": 2.8,
+        "unit": "ratio",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:25:00+00:00",
         "metric": "evicted_keys",
         "service": "session-cache",
-        "value": 270.87,
-        "unit": "score",
+        "value": 780,
+        "unit": "keys/min",
         "signal": "expected_evidence"
       },
       {
         "timestamp": "2026-01-15T12:25:00+00:00",
         "metric": "large_key_logs",
         "service": "session-cache",
-        "value": 310.88,
-        "unit": "score",
+        "value": 109,
+        "unit": "KB",
         "signal": "expected_evidence"
       }
     ],

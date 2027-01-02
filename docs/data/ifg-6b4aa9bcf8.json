@@ -1,0 +1,806 @@
+{
+  "schema_version": "incidentforge.evidence.v1",
+  "incident_id": "ifg-6b4aa9bcf8",
+  "started_at": "2026-01-15T11:55:00+00:00",
+  "service": "session-cache",
+  "severity": "SEV2",
+  "impact": "Authenticated users see intermittent logout loops for 7 percent of requests.",
+  "logs": [
+    {
+      "timestamp": "2026-01-15T11:55:00+00:00",
+      "level": "WARN",
+      "service": "profile-preview",
+      "message": "large preview-session keys written",
+      "trace_id": "44be5af571a4c715"
+    },
+    {
+      "timestamp": "2026-01-15T11:56:00+00:00",
+      "level": "WARN",
+      "service": "edge-router",
+      "message": "request sample accepted"
+    },
+    {
+      "timestamp": "2026-01-15T11:57:00+00:00",
+      "level": "INFO",
+      "service": "change-feed",
+      "message": "A mobile app release increased login traffic."
+    },
+    {
+      "timestamp": "2026-01-15T11:57:00+00:00",
+      "level": "INFO",
+      "service": "edge-router",
+      "message": "rate limiter budget healthy"
+    },
+    {
+      "timestamp": "2026-01-15T11:59:00+00:00",
+      "level": "INFO",
+      "service": "edge-router",
+      "message": "health check passed"
+    },
+    {
+      "timestamp": "2026-01-15T12:00:00+00:00",
+      "level": "WARN",
+      "service": "session-cache",
+      "message": "background refresh completed"
+    },
+    {
+      "timestamp": "2026-01-15T12:01:00+00:00",
+      "level": "INFO",
+      "service": "change-feed",
+      "message": "TLS handshakes had a small latency bump."
+    },
+    {
+      "timestamp": "2026-01-15T12:02:00+00:00",
+      "level": "WARN",
+      "service": "redis",
+      "message": "fragmentation ratio exceeds 2.0",
+      "trace_id": "6ecf7ebfe7c0333d"
+    },
+    {
+      "timestamp": "2026-01-15T12:03:00+00:00",
+      "level": "INFO",
+      "service": "session-cache",
+      "message": "health check passed"
+    },
+    {
+      "timestamp": "2026-01-15T12:05:00+00:00",
+      "level": "ERROR",
+      "service": "redis",
+      "message": "evicted keys rise",
+      "trace_id": "245dc39081f4aeca"
+    },
+    {
+      "timestamp": "2026-01-15T12:08:00+00:00",
+      "level": "INFO",
+      "service": "session-cache",
+      "message": "health check passed"
+    },
+    {
+      "timestamp": "2026-01-15T12:08:00+00:00",
+      "level": "WARN",
+      "service": "edge-router",
+      "message": "background refresh completed"
+    },
+    {
+      "timestamp": "2026-01-15T12:10:00+00:00",
+      "level": "ERROR",
+      "service": "pagerduty",
+      "message": "SEV2 alert triggered",
+      "trace_id": "ecacd683c6333cf5"
+    },
+    {
+      "timestamp": "2026-01-15T12:11:00+00:00",
+      "level": "INFO",
+      "service": "worker-pool",
+      "message": "health check passed"
+    },
+    {
+      "timestamp": "2026-01-15T12:16:00+00:00",
+      "level": "INFO",
+      "service": "edge-router",
+      "message": "health check passed"
+    },
+    {
+      "timestamp": "2026-01-15T12:18:00+00:00",
+      "level": "INFO",
+      "service": "session-cache",
+      "message": "request sample accepted"
+    },
+    {
+      "timestamp": "2026-01-15T12:18:00+00:00",
+      "level": "WARN",
+      "service": "edge-router",
+      "message": "background refresh completed"
+    },
+    {
+      "timestamp": "2026-01-15T12:24:00+00:00",
+      "level": "INFO",
+      "service": "worker-pool",
+      "message": "request sample accepted"
+    }
+  ],
+  "metrics": [
+    {
+      "timestamp": "2026-01-15T11:55:00+00:00",
+      "service": "session-cache",
+      "metric": "service_error_rate",
+      "value": 0.01,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:55:00+00:00",
+      "service": "session-cache",
+      "metric": "service_p95_latency_ms",
+      "value": 180,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:55:00+00:00",
+      "service": "session-cache",
+      "metric": "fragmentation_ratio",
+      "value": 1.2,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:55:00+00:00",
+      "service": "session-cache",
+      "metric": "evicted_keys",
+      "value": 0,
+      "unit": "keys/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:55:00+00:00",
+      "service": "session-cache",
+      "metric": "large_key_logs",
+      "value": 108,
+      "unit": "KB"
+    },
+    {
+      "timestamp": "2026-01-15T11:57:00+00:00",
+      "service": "session-cache",
+      "metric": "service_error_rate",
+      "value": 0.0226,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:57:00+00:00",
+      "service": "session-cache",
+      "metric": "service_p95_latency_ms",
+      "value": 1037,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:57:00+00:00",
+      "service": "session-cache",
+      "metric": "fragmentation_ratio",
+      "value": 1.47,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:57:00+00:00",
+      "service": "session-cache",
+      "metric": "evicted_keys",
+      "value": 98,
+      "unit": "keys/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:57:00+00:00",
+      "service": "session-cache",
+      "metric": "large_key_logs",
+      "value": 115,
+      "unit": "KB"
+    },
+    {
+      "timestamp": "2026-01-15T11:59:00+00:00",
+      "service": "session-cache",
+      "metric": "service_error_rate",
+      "value": 0.0396,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:59:00+00:00",
+      "service": "session-cache",
+      "metric": "service_p95_latency_ms",
+      "value": 2025,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T11:59:00+00:00",
+      "service": "session-cache",
+      "metric": "fragmentation_ratio",
+      "value": 1.73,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T11:59:00+00:00",
+      "service": "session-cache",
+      "metric": "evicted_keys",
+      "value": 195,
+      "unit": "keys/min"
+    },
+    {
+      "timestamp": "2026-01-15T11:59:00+00:00",
+      "service": "session-cache",
+      "metric": "large_key_logs",
+      "value": 110,
+      "unit": "KB"
+    },
+    {
+      "timestamp": "2026-01-15T12:01:00+00:00",
+      "service": "session-cache",
+      "metric": "service_error_rate",
+      "value": 0.0509,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:01:00+00:00",
+      "service": "session-cache",
+      "metric": "service_p95_latency_ms",
+      "value": 2731,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:01:00+00:00",
+      "service": "session-cache",
+      "metric": "fragmentation_ratio",
+      "value": 2.0,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:01:00+00:00",
+      "service": "session-cache",
+      "metric": "evicted_keys",
+      "value": 292,
+      "unit": "keys/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:01:00+00:00",
+      "service": "session-cache",
+      "metric": "large_key_logs",
+      "value": 108,
+      "unit": "KB"
+    },
+    {
+      "timestamp": "2026-01-15T12:03:00+00:00",
+      "service": "session-cache",
+      "metric": "service_error_rate",
+      "value": 0.063,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:03:00+00:00",
+      "service": "session-cache",
+      "metric": "service_p95_latency_ms",
+      "value": 4217,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:03:00+00:00",
+      "service": "session-cache",
+      "metric": "fragmentation_ratio",
+      "value": 2.27,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:03:00+00:00",
+      "service": "session-cache",
+      "metric": "evicted_keys",
+      "value": 390,
+      "unit": "keys/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:03:00+00:00",
+      "service": "session-cache",
+      "metric": "large_key_logs",
+      "value": 109,
+      "unit": "KB"
+    },
+    {
+      "timestamp": "2026-01-15T12:05:00+00:00",
+      "service": "session-cache",
+      "metric": "service_error_rate",
+      "value": 0.0648,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:05:00+00:00",
+      "service": "session-cache",
+      "metric": "service_p95_latency_ms",
+      "value": 1265,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:05:00+00:00",
+      "service": "session-cache",
+      "metric": "fragmentation_ratio",
+      "value": 2.53,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:05:00+00:00",
+      "service": "session-cache",
+      "metric": "evicted_keys",
+      "value": 488,
+      "unit": "keys/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:05:00+00:00",
+      "service": "session-cache",
+      "metric": "large_key_logs",
+      "value": 96,
+      "unit": "KB"
+    },
+    {
+      "timestamp": "2026-01-15T12:07:00+00:00",
+      "service": "session-cache",
+      "metric": "service_error_rate",
+      "value": 0.1003,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:07:00+00:00",
+      "service": "session-cache",
+      "metric": "service_p95_latency_ms",
+      "value": 5803,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:07:00+00:00",
+      "service": "session-cache",
+      "metric": "fragmentation_ratio",
+      "value": 2.8,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:07:00+00:00",
+      "service": "session-cache",
+      "metric": "evicted_keys",
+      "value": 585,
+      "unit": "keys/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:07:00+00:00",
+      "service": "session-cache",
+      "metric": "large_key_logs",
+      "value": 120,
+      "unit": "KB"
+    },
+    {
+      "timestamp": "2026-01-15T12:09:00+00:00",
+      "service": "session-cache",
+      "metric": "service_error_rate",
+      "value": 0.1115,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:09:00+00:00",
+      "service": "session-cache",
+      "metric": "service_p95_latency_ms",
+      "value": 4537,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:09:00+00:00",
+      "service": "session-cache",
+      "metric": "fragmentation_ratio",
+      "value": 2.8,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:09:00+00:00",
+      "service": "session-cache",
+      "metric": "evicted_keys",
+      "value": 682,
+      "unit": "keys/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:09:00+00:00",
+      "service": "session-cache",
+      "metric": "large_key_logs",
+      "value": 117,
+      "unit": "KB"
+    },
+    {
+      "timestamp": "2026-01-15T12:11:00+00:00",
+      "service": "session-cache",
+      "metric": "service_error_rate",
+      "value": 0.08,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:11:00+00:00",
+      "service": "session-cache",
+      "metric": "service_p95_latency_ms",
+      "value": 3598,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:11:00+00:00",
+      "service": "session-cache",
+      "metric": "fragmentation_ratio",
+      "value": 2.8,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:11:00+00:00",
+      "service": "session-cache",
+      "metric": "evicted_keys",
+      "value": 780,
+      "unit": "keys/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:11:00+00:00",
+      "service": "session-cache",
+      "metric": "large_key_logs",
+      "value": 113,
+      "unit": "KB"
+    },
+    {
+      "timestamp": "2026-01-15T12:13:00+00:00",
+      "service": "session-cache",
+      "metric": "service_error_rate",
+      "value": 0.0919,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:13:00+00:00",
+      "service": "session-cache",
+      "metric": "service_p95_latency_ms",
+      "value": 7408,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:13:00+00:00",
+      "service": "session-cache",
+      "metric": "fragmentation_ratio",
+      "value": 2.8,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:13:00+00:00",
+      "service": "session-cache",
+      "metric": "evicted_keys",
+      "value": 780,
+      "unit": "keys/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:13:00+00:00",
+      "service": "session-cache",
+      "metric": "large_key_logs",
+      "value": 117,
+      "unit": "KB"
+    },
+    {
+      "timestamp": "2026-01-15T12:15:00+00:00",
+      "service": "session-cache",
+      "metric": "service_error_rate",
+      "value": 0.0871,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:15:00+00:00",
+      "service": "session-cache",
+      "metric": "service_p95_latency_ms",
+      "value": 3898,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:15:00+00:00",
+      "service": "session-cache",
+      "metric": "fragmentation_ratio",
+      "value": 2.8,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:15:00+00:00",
+      "service": "session-cache",
+      "metric": "evicted_keys",
+      "value": 780,
+      "unit": "keys/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:15:00+00:00",
+      "service": "session-cache",
+      "metric": "large_key_logs",
+      "value": 97,
+      "unit": "KB"
+    },
+    {
+      "timestamp": "2026-01-15T12:17:00+00:00",
+      "service": "session-cache",
+      "metric": "service_error_rate",
+      "value": 0.1136,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:17:00+00:00",
+      "service": "session-cache",
+      "metric": "service_p95_latency_ms",
+      "value": 5545,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:17:00+00:00",
+      "service": "session-cache",
+      "metric": "fragmentation_ratio",
+      "value": 2.8,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:17:00+00:00",
+      "service": "session-cache",
+      "metric": "evicted_keys",
+      "value": 780,
+      "unit": "keys/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:17:00+00:00",
+      "service": "session-cache",
+      "metric": "large_key_logs",
+      "value": 120,
+      "unit": "KB"
+    },
+    {
+      "timestamp": "2026-01-15T12:19:00+00:00",
+      "service": "session-cache",
+      "metric": "service_error_rate",
+      "value": 0.087,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:19:00+00:00",
+      "service": "session-cache",
+      "metric": "service_p95_latency_ms",
+      "value": 5326,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:19:00+00:00",
+      "service": "session-cache",
+      "metric": "fragmentation_ratio",
+      "value": 2.8,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:19:00+00:00",
+      "service": "session-cache",
+      "metric": "evicted_keys",
+      "value": 780,
+      "unit": "keys/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:19:00+00:00",
+      "service": "session-cache",
+      "metric": "large_key_logs",
+      "value": 117,
+      "unit": "KB"
+    },
+    {
+      "timestamp": "2026-01-15T12:21:00+00:00",
+      "service": "session-cache",
+      "metric": "service_error_rate",
+      "value": 0.1037,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:21:00+00:00",
+      "service": "session-cache",
+      "metric": "service_p95_latency_ms",
+      "value": 8879,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:21:00+00:00",
+      "service": "session-cache",
+      "metric": "fragmentation_ratio",
+      "value": 2.8,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:21:00+00:00",
+      "service": "session-cache",
+      "metric": "evicted_keys",
+      "value": 780,
+      "unit": "keys/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:21:00+00:00",
+      "service": "session-cache",
+      "metric": "large_key_logs",
+      "value": 115,
+      "unit": "KB"
+    },
+    {
+      "timestamp": "2026-01-15T12:23:00+00:00",
+      "service": "session-cache",
+      "metric": "service_error_rate",
+      "value": 0.0955,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:23:00+00:00",
+      "service": "session-cache",
+      "metric": "service_p95_latency_ms",
+      "value": 8209,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:23:00+00:00",
+      "service": "session-cache",
+      "metric": "fragmentation_ratio",
+      "value": 2.8,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:23:00+00:00",
+      "service": "session-cache",
+      "metric": "evicted_keys",
+      "value": 780,
+      "unit": "keys/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:23:00+00:00",
+      "service": "session-cache",
+      "metric": "large_key_logs",
+      "value": 113,
+      "unit": "KB"
+    },
+    {
+      "timestamp": "2026-01-15T12:25:00+00:00",
+      "service": "session-cache",
+      "metric": "service_error_rate",
+      "value": 0.115,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:25:00+00:00",
+      "service": "session-cache",
+      "metric": "service_p95_latency_ms",
+      "value": 3870,
+      "unit": "milliseconds"
+    },
+    {
+      "timestamp": "2026-01-15T12:25:00+00:00",
+      "service": "session-cache",
+      "metric": "fragmentation_ratio",
+      "value": 2.8,
+      "unit": "ratio"
+    },
+    {
+      "timestamp": "2026-01-15T12:25:00+00:00",
+      "service": "session-cache",
+      "metric": "evicted_keys",
+      "value": 780,
+      "unit": "keys/min"
+    },
+    {
+      "timestamp": "2026-01-15T12:25:00+00:00",
+      "service": "session-cache",
+      "metric": "large_key_logs",
+      "value": 109,
+      "unit": "KB"
+    }
+  ],
+  "traces": [
+    {
+      "timestamp": "2026-01-15T11:55:00+00:00",
+      "service": "session-cache",
+      "operation": "handle_request",
+      "duration_ms": 247,
+      "status": "OK",
+      "trace_id": "44be5af571a4c715",
+      "span_id": "span-0-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T11:55:01+00:00",
+      "service": "redis-primary",
+      "operation": "dependency_call",
+      "duration_ms": 109,
+      "status": "OK",
+      "trace_id": "44be5af571a4c715",
+      "span_id": "span-0-1",
+      "parent_span_id": "span-0-0"
+    },
+    {
+      "timestamp": "2026-01-15T11:58:00+00:00",
+      "service": "session-cache",
+      "operation": "handle_request",
+      "duration_ms": 210,
+      "status": "OK",
+      "trace_id": "fa448cb6fee19abd",
+      "span_id": "span-1-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T11:58:01+00:00",
+      "service": "redis-primary",
+      "operation": "dependency_call",
+      "duration_ms": 110,
+      "status": "OK",
+      "trace_id": "fa448cb6fee19abd",
+      "span_id": "span-1-1",
+      "parent_span_id": "span-1-0"
+    },
+    {
+      "timestamp": "2026-01-15T12:01:00+00:00",
+      "service": "session-cache",
+      "operation": "handle_request",
+      "duration_ms": 391,
+      "status": "OK",
+      "trace_id": "033ccdd5ed69a37e",
+      "span_id": "span-2-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T12:01:01+00:00",
+      "service": "redis-primary",
+      "operation": "dependency_call",
+      "duration_ms": 246,
+      "status": "OK",
+      "trace_id": "033ccdd5ed69a37e",
+      "span_id": "span-2-1",
+      "parent_span_id": "span-2-0"
+    },
+    {
+      "timestamp": "2026-01-15T12:04:00+00:00",
+      "service": "session-cache",
+      "operation": "handle_request",
+      "duration_ms": 1338,
+      "status": "ERROR",
+      "trace_id": "73afe81b39c66fa1",
+      "span_id": "span-3-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T12:04:01+00:00",
+      "service": "redis-primary",
+      "operation": "dependency_call",
+      "duration_ms": 607,
+      "status": "OK",
+      "trace_id": "73afe81b39c66fa1",
+      "span_id": "span-3-1",
+      "parent_span_id": "span-3-0"
+    },
+    {
+      "timestamp": "2026-01-15T12:07:00+00:00",
+      "service": "session-cache",
+      "operation": "handle_request",
+      "duration_ms": 1366,
+      "status": "ERROR",
+      "trace_id": "5605320c796a9426",
+      "span_id": "span-4-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T12:07:01+00:00",
+      "service": "redis-primary",
+      "operation": "dependency_call",
+      "duration_ms": 1024,
+      "status": "ERROR",
+      "trace_id": "5605320c796a9426",
+      "span_id": "span-4-1",
+      "parent_span_id": "span-4-0"
+    },
+    {
+      "timestamp": "2026-01-15T12:10:00+00:00",
+      "service": "session-cache",
+      "operation": "handle_request",
+      "duration_ms": 2155,
+      "status": "ERROR",
+      "trace_id": "761b5092a355b686",
+      "span_id": "span-5-0",
+      "parent_span_id": null
+    },
+    {
+      "timestamp": "2026-01-15T12:10:01+00:00",
+      "service": "redis-primary",
+      "operation": "dependency_call",
+      "duration_ms": 1428,
+      "status": "ERROR",
+      "trace_id": "761b5092a355b686",
+      "span_id": "span-5-1",
+      "parent_span_id": "span-5-0"
+    }
+  ]
+}
